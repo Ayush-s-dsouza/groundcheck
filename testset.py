@@ -105,18 +105,25 @@ async def _generate_questions(
         snippet_len=SNIPPET_LEN,
         snippet=snippet,
     )
+    # Let API errors propagate so main() can log them
+    msg = await client.messages.create(
+        model="claude-haiku-4-5-20251001",
+        max_tokens=256,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    text = msg.content[0].text.strip()
+    # Strip markdown fences if the model wrapped its output
+    for fence in ("```json", "```"):
+        if text.startswith(fence):
+            text = text[len(fence):].strip()
+    if text.endswith("```"):
+        text = text[:-3].strip()
     try:
-        msg = await client.messages.create(
-            model="claude-haiku-4-5-20251001",
-            max_tokens=256,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        text = msg.content[0].text.strip()
         parsed = json.loads(text)
         if isinstance(parsed, list):
             return [q for q in parsed if isinstance(q, str)][:2]
-    except (json.JSONDecodeError, Exception):
-        pass
+    except json.JSONDecodeError as e:
+        raise ValueError(f"JSON parse failed — model returned: {text[:200]!r}") from e
     return []
 
 
