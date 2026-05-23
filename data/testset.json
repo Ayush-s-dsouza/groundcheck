@@ -1,0 +1,1014 @@
+{
+  "generated_at": "2026-05-23T14:24:14.614316+00:00",
+  "corpus_size": 81,
+  "sample_size": 60,
+  "corpus": {
+    "8fa335fd-2970-4790-a174-699051580d1c": {
+      "title": "YC CEO's Open-Source AI Brain: GBrain · Shubham Saboo",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nShubham Saboo’s Post\nShubham Saboo\n1h YC CEO just open-sourced the AI brain that runs his entire life 🤯 You can use it with Hermes, OpenClaw or any other agent setup. 17,888 pages. 4,383 people. 723 companies. 21 cron jobs running autonomously. Built in 12 days. It's called GBrain. 100% Open Source. Every AI agent has the same problem. It's smart in the moment and forgetful forever. Every conversation starts from zero. Every query re-derives the same context from scratch. RAG patches it. Nothing solves it. GB",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nShubham Saboo’s Post\nShubham Saboo\n1h YC CEO just open-sourced the AI brain that runs his entire life 🤯 You can use it with Hermes, OpenClaw or any other agent setup. 17,888 pages. 4,383 people. 723 companies. 21 cron jobs running autonomously. Built in 12 days. It's called GBrain. 100% Open Source. Every AI agent has the same problem. It's smart in the moment and forgetful forever. Every conversation starts from zero. Every query re-derives the same context from scratch. RAG patches it. Nothing solves it. GBrain takes a different approach. Instead of re-computing knowledge every query, it pre-computes and maintains a \"compiled truth\" for every entity in your life. The brain compounds daily as it ingests meetings, emails, tweets, voice calls, and ideas. You wake up smarter than when you went to bed. This is the system Garry built to run his own OpenClaw and Hermes deployments. Not a demo. The actual production brain behind his agents. What makes it different: 📌 Self-wiring knowledge graph\nEvery page write extracts entity references and creates typed edges (attended, works_at, invested_in, founded, advises) with zero LLM calls. Ask \"who works at Acme AI?\" or \"what did Bob invest in this quarter?\" and get answers vector search alone can't reach. 📌 Compiled summaries with evidence trails\nPages are organized into clean categories. People, companies, deals, meetings, projects, concepts. Each page has a compiled summary on top and an append-only evidence trail below. 📌 Attention tiers that scale with signal\nMention someone once, they get a stub page. Three mentions triggers web enrichment. Meet them in person or hit 8+ mentions and the full research pipeline kicks in. The brain decides how much attention someone deserves. 📌 43 curated skills\nSignal capture, ingest, enrichment, citation fixing, daily task management, cron scheduling, eval framework. Intelligence lives in markdown skill files, not the runtime. 📌 Benchmarked retrieval\nBeats the graph-disabled variant and outperforms BM25 + vector-only RAG by a fair margin. Works as a standalone CLI, an MCP server for Claude Code and Cursor, or a one-click deploy on OpenClaw or Railway. Install takes about 30 minutes. Most agents remember. This one connects, enriches, and gets sharper while you sleep. Link to the GitHub repo in the comments. 40\n5 Comments\nLike\nComment\nShare\nShubham Saboo\n1h GitHub: https://github.com/garrytan/gbrain Like\nReply\n5 Reactions\nGargi Gupta\n1h Super interesting! Thanks for sharing Like\nReply\n4 Reactions\nKairos Data Labs\n1h will check it out….thank you! Like\nReply\n4 Reactions\nSee more comments To view or add a comment, sign in 93,370 followers 1,408 Posts 2 Articles\nView Profile More from this author\nRetrieval-Augmented Generation (RAG): Enhancing LLMs with Precision and Context\nShubham Saboo 1y\nRight to Adequate Housing in era of Modern Finance\nShubham Saboo 5y\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more LinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage more content Create your free account or sign in to continue your search Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "d2748ac6-ca31-4d59-bbd5-8b2c91e5c81f": {
+      "title": "AI's Evolution: Assistant to Autonomous Workers · Nikunj K.",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nNikunj K.’s Post\nNikunj K.\n14h Even in the AI pilled crowd of the Bay Area, I think VERY few people have priced in the fact that we have already gone from assistant -> coworker -> and soon entering autonomous workers.. Yes, \"autonomy\" truly doesn't work yet, but the harnesses and the model capabilities are going to get us there within this area for a large faction of jobs. This is quite evident from a) labs desire to collect long horizon task data in RL environments b) these model harnesses allowing longer an",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nNikunj K.’s Post\nNikunj K.\n14h Even in the AI pilled crowd of the Bay Area, I think VERY few people have priced in the fact that we have already gone from assistant -> coworker -> and soon entering autonomous workers.. Yes, \"autonomy\" truly doesn't work yet, but the harnesses and the model capabilities are going to get us there within this area for a large faction of jobs. This is quite evident from a) labs desire to collect long horizon task data in RL environments b) these model harnesses allowing longer and longer tasks (see /goal or Droid Missions) and c) how good these models are able to recursively correct its mistakes. AI has officially entered the diffusion era (not diffusion models) where models just need to be diffused in everything they do. And that will take the next 10-20 years or as I call it the last mile of the last mile. 12\n2 Comments\nLike\nComment\nShare\nAbhishek Kochhar\n11h Do you see more knowledge workers move towards FDE-style gig work, as an effect of that? Would these be ex-engineers or AI generalists? Like\nReply\nAmjad F.\n14h Not yet full autonomy, not until we're able to control these agents actions at runtime per tool, and not until real os level rule enforcement is established. Glad we're making it happen with https://faramesh.dev Worth checking it out Nikunj K. Like\nReply\nSee more comments To view or add a comment, sign in 18,222 followers 1,199 Posts 14 Articles\nView Profile More from this author\nThe Mess Is The Work\nNikunj K. 3w\nFear\nNikunj K. 1mo\nYour Only Competition is You\nNikunj K. 1mo\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more LinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage more content Create your free account or sign in to continue your search Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "cc8efe40-d3ce-4e1e-a978-d2c1a0f0106c": {
+      "title": "Learning System Design Through Real-World Case Studies · Shaurya Pratap Singh",
+      "content_snippet": "Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy. Skip to main content LinkedIn Top Content People Learning Jobs Games Sign in Join now Shaurya Pratap Singh’s Post Shaurya Pratap Singh 21h Report this post If you want to get good at System Design in ~6 weeks, stop randomly watching videos. Study real systems. While working across Amazon → Salesforce → Microsoft, one thing became very clear to me: You don’t learn system design by memorizing terms like load balancer, cache, sharding, queues. You learn it by b",
+      "full_content_text": "Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy. Skip to main content LinkedIn Top Content People Learning Jobs Games Sign in Join now Shaurya Pratap Singh’s Post Shaurya Pratap Singh 21h Report this post If you want to get good at System Design in ~6 weeks, stop randomly watching videos. Study real systems. While working across Amazon → Salesforce → Microsoft, one thing became very clear to me: You don’t learn system design by memorizing terms like load balancer, cache, sharding, queues. You learn it by breaking down how real-world products actually work. Here are 21 system design case studies that will sharpen your thinking: 1️⃣ How WhatsApp Works ↳ https://lnkd.in/eU2fswMi 2️⃣ How Amazon S3 Works ↳ https://lnkd.in/e2p7qXri 3️⃣ How Uber Finds Nearby Drivers ↳ https://lnkd.in/eeqH9Hjh 4️⃣ How Google Docs Works ↳ https://lnkd.in/ehPNA7Az 5️⃣ How Spotify Works ↳ https://lnkd.in/eGbWVeNW 6️⃣ How URL Shortener Works ↳ https://lnkd.in/evFTZVQq 7️⃣ How Kafka Works ↳ https://lnkd.in/eTtVAjTg 8️⃣ How YouTube Works ↳ https://lnkd.in/e7q9F4Sg 9️⃣ How Reddit Works ↳ https://lnkd.in/egmm_P7a 🔟 How Uber Computes ETA ↳ https://lnkd.in/eVKV2ePC 1️⃣1️⃣ How Payment Systems Work ↳ https://lnkd.in/ecVw7jfi 1️⃣2️⃣ How Slack Works ↳ https://lnkd.in/eATMDjrK 1️⃣3️⃣ How Google Search Works ↳ https://lnkd.in/exsvNqFn 1️⃣4️⃣ How Tinder Works ↳ https://lnkd.in/en65fv-W 1️⃣5️⃣ How Twitter Timeline Works ↳ https://lnkd.in/eniXMPfU 1️⃣6️⃣ How Airbnb Works ↳ https://lnkd.in/dGVfstQM 1️⃣7️⃣ How Amazon Lambda Works ↳ https://lnkd.in/eNd3Z5Yn 1️⃣8️⃣ How Stock Exchange Works ↳ https://lnkd.in/eNf2QxVZ 1️⃣9️⃣ How LLMs like ChatGPT Actually Work ↳ https://lnkd.in/eSd6fS7n 2️⃣0️⃣ How AirTags Work ↳ https://lnkd.in/ec75eiCH 2️⃣1️⃣ How Bluesky Works ↳ https://lnkd.in/eEhB8V_k 💡 Pro tip: Don’t just read them. For each system, ask yourself: • What are the core components? • Where is caching used? • What database would you choose and why? • How would it scale to 100× traffic? That’s how you actually get better at system design. 522 8 Comments Like Comment Share Copy LinkedIn Facebook X Saurav Kumar 17h Report this comment This is a goldmine Shaurya Pratap Singh. Memorizing definitions is one thing, but understanding the architectural trade-offs in real-world systems like S3 or WhatsApp is where the real learning happens. Thanks for sharing these case studies! Like Reply 1 Reaction Anish Sethi 16h Report this comment Looks pretty useful. Thanks 👍 Like Reply 1 Reaction Shiv Soni 18h Report this comment Useful, thanks for sharing Like Reply 1 Reaction Guru Gandharv 15h Report this comment 💯🔥 Like Reply 1 Reaction Venkatesh Patnala 18h Report this comment Helpful 👍 Like Reply 1 Reaction Dhanraj Sardana 2h Report this comment Really helpful 👌 Like Reply 1 Reaction Shantanu G. 4h Report this comment Abhidha Gupta Like Reply 1 Reaction Aanchal Sharma 17h Report this comment Saved !! Like Reply 1 Reaction See more comments To view or add a comment, sign in 32,656 followers 154 Posts View Profile Explore content categories Career Productivity Finance Soft Skills & Emotional Intelligence Project Management Education Technology Leadership Ecommerce User Experience Show more Show less LinkedIn © 2026 About Accessibility User Agreement Privacy Policy Your California Privacy Choices Cookie Policy Copyright Policy Brand Policy Guest Controls Community Guidelines العربية (Arabic) বাংলা (Bangla) Čeština (Czech) Dansk (Danish) Deutsch (German) Ελληνικά (Greek) English (English) Español (Spanish) فارسی (Persian) Suomi (Finnish) Français (French) हिंदी (Hindi) Magyar (Hungarian) Bahasa Indonesia (Indonesian) Italiano (Italian) עברית (Hebrew) 日本語 (Japanese) 한국어 (Korean) मराठी (Marathi)"
+    },
+    "51d7d491-6035-4172-b968-43038c10ab97": {
+      "title": "Google's 2026 AI Roadmap and Gemini Models · Shirish",
+      "content_snippet": "GOOGLE JUST SHIPPED ITS ENTIRE 2026 ROADMAP IN ONE KEYNOTE Gemini 3.5 Flash → new flagship. frontier brain, agentic, beats 3.1 pro, 4x faster Gemini 3.5 Pro → the bigger one, drops next month Gemini Omni → any input in, editable VIDEO out Gemini Spark → a personal agent… pic.twitter.com/r5yFurhISb &mdash; shirish (@shiri_shh) May 19, 2026",
+      "full_content_text": "GOOGLE JUST SHIPPED ITS ENTIRE 2026 ROADMAP IN ONE KEYNOTE Gemini 3.5 Flash → new flagship. frontier brain, agentic, beats 3.1 pro, 4x faster Gemini 3.5 Pro → the bigger one, drops next month Gemini Omni → any input in, editable VIDEO out Gemini Spark → a personal agent… pic.twitter.com/r5yFurhISb &mdash; shirish (@shiri_shh) May 19, 2026"
+    },
+    "313617e4-532f-4a2e-9536-26f031d6e84c": {
+      "title": "Laid-off Engineer's Viral Video Job Search Strategy · Harshit Badiger",
+      "content_snippet": "Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy. Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now Harshit Badiger’s Post\nHarshit Badiger\n8h Edited\nReport this post Two months after he got laid off, a video he recorded in his office was being passed around the internet like contraband. Meet Vasilios Syrakis who spent 8 years at Atlassian on edge infrastructure. The unglamorous wiring behind every Jira ticket your team has ever opened. Then came the calendar invite. The Z",
+      "full_content_text": "Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy. Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now Harshit Badiger’s Post\nHarshit Badiger\n8h Edited\nReport this post Two months after he got laid off, a video he recorded in his office was being passed around the internet like contraband. Meet Vasilios Syrakis who spent 8 years at Atlassian on edge infrastructure. The unglamorous wiring behind every Jira ticket your team has ever opened. Then came the calendar invite. The Zoom call. The login that stopped working before he could close the laptop. Most engineers update LinkedIn, grind LeetCode, apply to 80 jobs over a weekend. Vasilios opened OBS and recorded 38 minutes walking through everything he built. Load balancers. Proxy architecture. The Envoy control plane quietly routing traffic into a multi-billion dollar SaaS company. He uploaded it and walked away. One commenter said it looked rehearsed and it looked like an interview pitch. Vasilios replied that this wasn't the plan, but it was working out that way, and he would recommend it to anyone. That line is the entire shift. Getting hired was never a technical problem. It was always a marketing problem in a hoodie. The engineers who win are not the strongest in the room, they are the ones whose work is already in the recruiter's tabs before the first call. Most laid-off engineers post a story and sell vulnerability. Recruiters scroll past 200 of those a day. Vasilios posted an artifact. A thing that explains itself before anyone needs to ask. Your work is your resume. Atlassian owned his work in March. By May, he owned it back. ❤️ 61 7 Comments\nLike Comment\nShare\nCopy\nLinkedIn\nFacebook\nX\nVasilios Syrakis 5h\nReport this comment the way you wrote this is hilarious, so dramatic also it's my office not my living room 😄 Like\nReply\n21 Reactions 22 Reactions\nShivali Sharma 8h\nReport this comment So true. Interviews today are less about resumes and more about clarity, communication, and the narrative you build around your work. Like\nReply\n1 Reaction 2 Reactions\nJay T. 3h\nReport this comment Saw his video on X and it was quite interesting & insightful. Like\nReply\n1 Reaction 2 Reactions\nSee more comments To view or add a comment, sign in 5,433 followers 396 Posts\nView Profile Explore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nTechnology\nLeadership\nEcommerce\nUser Experience\nShow more Show less\nLinkedIn © 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nالعربية (Arabic)\nবাংলা (Bangla)\nČeština (Czech)\nDansk (Danish)\nDeutsch (German)\nΕλληνικά (Greek)\nEnglish (English)\nEspañol (Spanish)\nفارسی (Persian)\nSuomi (Finnish)\nFrançais (French)\nहिंदी (Hindi)\nMagyar (Hungarian)\nBahasa Indonesia (Indonesian)\nItaliano (Italian)\nעברית (Hebrew)\n日本語 (Japanese)\n한국어 (Korean)\nमराठी (Marathi)\nBahasa Malaysia (Malay)\nNederlands (Dutch)\nNorsk (Norwegian)\nਪੰਜਾਬੀ (Punjabi)\nPolski (Polish)\nPortuguês (Portuguese)\nRomână (Romanian)\nРусский (Russian)\nSvenska (Swedish)\nతెలుగు (Telugu)\nภาษาไทย (Thai)\nTagalog (Tagalog)\nTürkçe (Turkish)\nУкраїнська (Ukrainian)\nTiếng Việt (Vietnamese)\n简体中文 (Chinese (Simplified))\n正體中文 (Chinese (Traditional))\nLanguage more content Create your free account or sign in to continue your search Email or phone Password Show Forgot password? Sign in\nSign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "9d175a1f-eab3-42ef-898b-e8ef40666404": {
+      "title": "The Fast Lane to Mediocrity · Aditya Agarwal",
+      "content_snippet": "Don’t miss what’s happening\nPeople on X are the first to know.\nLog in\nSign up\nArticle\nSee new posts\nConversation\nAditya Agarwal\n@adityaag\nThe Fast Lane to Mediocrity\n71\n273\n1.6K\n406K\nSometimes speed is just impatience disguised as ambition.\nNobody in Silicon Valley cares what you did a decade ago. Even more so now, when a month in AI time can feel like years in SaaS time.\nThis ecosystem runs on obsession with the future. It doesn’t matter if you started a company twenty years ago and took it public. If you’ve stopped building, you’re forgotten. There’s an egalitarianism here which I haven’t fo",
+      "full_content_text": "Don’t miss what’s happening\nPeople on X are the first to know.\nLog in\nSign up\nArticle\nSee new posts\nConversation\nAditya Agarwal\n@adityaag\nThe Fast Lane to Mediocrity\n71\n273\n1.6K\n406K\nSometimes speed is just impatience disguised as ambition.\nNobody in Silicon Valley cares what you did a decade ago. Even more so now, when a month in AI time can feel like years in SaaS time.\nThis ecosystem runs on obsession with the future. It doesn’t matter if you started a company twenty years ago and took it public. If you’ve stopped building, you’re forgotten. There’s an egalitarianism here which I haven’t found anywhere else in the world. That quality is Silicon Valley’s superpower.\nBut lately, I’ve watched it curdle into something destructive.\nThe average tenure at startups keeps compressing. I see brilliant researchers cycling between labs every eighteen months, never staying long enough to push past the frontier they wanted to explore. Founders wind down companies after a year, not because they tested the idea and lost conviction, but because the initial excitement wore off and something shinier appeared. I see engineers treat career progression like a video game. Collect the title, vest the cliff, move to the next stage.\nTo be clear, there’s good speed and there’s bad speed.\nGood speed is table stakes. It’s strategic velocity, when you take fast signals seriously and pivot from stagnant ideas. Learning cycles get compressed and execution compounds, getting you from insight to iteration before the world has caught up.\nBad speed is impatience that pretends to be ambition. It optimizes for novelty over depth and doesn’t let you sit long enough inside the unglamorous stretch where the real edge is formed. Because the truth is that the frontier rarely yields itself in the first six months.\nThe danger today is that AI’s pace can make constant reorientation look like progress. Every week brings a new model, a new lab, a new interface, a new consensus. Reorientation at good speed can be strategic. But when everyone is perpetually restarting at bad speed, nobody stays long enough to discover something non-obvious. And increasingly, that’s what bad speed looks like: an ecosystem optimized for perpetual beginnings, but allergic to the endurance required for real breakthroughs.\nThe harder skill now is discernment, knowing when a pivot reflects genuine new information and when it’s simply fueled by fear, impatience, or the seduction of momentum itself.\nAI tools make it dangerously easy to generate forward motion. You can prototype faster, test faster, ship faster, and convince yourself faster that you’re on the right path. But lower friction can also mean accelerating false starts and finding yourself in a local maxima.\nFinding the right footing at the very beginning matters more than ever. In a world where it’s cheap to build almost anything, the real edge is choosing what is actually worth building and staying with it long enough to learn something the market doesn’t know yet.\nWhy Depth Always Beats Bad Speed\nYou don’t really understand a problem until you’ve lived inside it for a while. Trust with a team isn’t built in a quarter. Neither is the kind of institutional knowledge that lets you see second- and third-order consequences before they happen. The most valuable professional assets (judgment, relationships, domain expertise) compound. Cut the timeline short and you never reach the part of the curve where the returns become extraordinary.\nWhen I visited hard-tech companies in El Segundo, where teams are building electric boats, nuclear reactors, and space habitats, what struck me wasn’t just the ambition. It was the time horizon. Conversations there stretch decades, not quarters. Nobody talks about disruption. They talk about what needs to exist and the painstaking work of figuring out how. There’s a seriousness to that kind of building that you lose when you’re optimizing for eighteen-month cycles. It reminded me of old-school Silicon Valley, before everything became a show, when people built things because someone had to build them.\nIf you only spend a short amount of time on a project, the most you can do is modify an existing solution. You can make something faster, cleaner, cheaper, more polished. But genuine novelty demands a different kind of compounding. You have to compound toward creation, not toward endless modification of what already exists.\nIn a world where AI is compressing the time it takes to execute, compounding matters more, not less. When powerful tools can handle more of the building, the bottleneck shifts to knowing what to build and why. That kind of judgment doesn’t come from a weekend with a new model. It comes from years of accumulation.\nWe live in fast times. AI is rewriting the assumptions underneath entire industries. The temptation to optimize for optionality is completely rational. But grit, resilience, and loyalty will be eternal traits of the best people. No amount of speed changes that.\nWan"
+    },
+    "02c0ce58-3ee5-4197-8211-83370cec6eb9": {
+      "title": "The Art & Science of Private Equity · Shreya Nethi",
+      "content_snippet": "Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy. Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now Shreya Nethi’s Post\nShreya Nethi\n16h\nReport this post While brushing up on my private equity knowledge, I wanted to bring everything together in one place and ended up with this compilation. So I thought I’d share it here in case it’s useful for others preparing for PE interviews, refreshing fundamentals, or just curious about how the space works. It’s not meant to be exhau",
+      "full_content_text": "Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy. Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now Shreya Nethi’s Post\nShreya Nethi\n16h\nReport this post While brushing up on my private equity knowledge, I wanted to bring everything together in one place and ended up with this compilation. So I thought I’d share it here in case it’s useful for others preparing for PE interviews, refreshing fundamentals, or just curious about how the space works. It’s not meant to be exhaustive, but rather a practical compilation of the concepts I wanted in one place. If it helps even one person save some time or learn something new, that’s a win. Private Equity Prep - https://lnkd.in/dnXjPjcj The Art & Science of Private Equity 6a085e824c25ea4fbec9228c--privateequityprep.netlify.app 33 3 Comments\nLike Comment\nShare\nCopy\nLinkedIn\nFacebook\nX\nPeter Naguib 14h\nReport this comment very insightful shreya Like\nReply\n1 Reaction 2 Reactions\nYash Sahai 10h\nReport this comment This looks really helpful! Thanks for the compilation! Like\nReply\n1 Reaction 2 Reactions\nPhilipp Link 10h\nReport this comment This is great! Like\nReply\n1 Reaction 2 Reactions\nSee more comments To view or add a comment, sign in 1,172 followers 3 Posts\nView Profile Explore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nTechnology\nLeadership\nEcommerce\nUser Experience\nShow more Show less\nLinkedIn © 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nالعربية (Arabic)\nবাংলা (Bangla)\nČeština (Czech)\nDansk (Danish)\nDeutsch (German)\nΕλληνικά (Greek)\nEnglish (English)\nEspañol (Spanish)\nفارسی (Persian)\nSuomi (Finnish)\nFrançais (French)\nहिंदी (Hindi)\nMagyar (Hungarian)\nBahasa Indonesia (Indonesian)\nItaliano (Italian)\nעברית (Hebrew)\n日本語 (Japanese)\n한국어 (Korean)\nमराठी (Marathi)\nBahasa Malaysia (Malay)\nNederlands (Dutch)\nNorsk (Norwegian)\nਪੰਜਾਬੀ (Punjabi)\nPolski (Polish)\nPortuguês (Portuguese)\nRomână (Romanian)\nРусский (Russian)\nSvenska (Swedish)\nతెలుగు (Telugu)\nภาษาไทย (Thai)\nTagalog (Tagalog)\nTürkçe (Turkish)\nУкраїнська (Ukrainian)\nTiếng Việt (Vietnamese)\n简体中文 (Chinese (Simplified))\n正體中文 (Chinese (Traditional))\nLanguage more content Create your free account or sign in to continue your search Email or phone Password Show Forgot password? Sign in\nSign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "77afb02a-3b5e-40be-9029-0b6b618d4740": {
+      "title": "Chrome Extension for Automating LinkedIn Connections · Muskaan Sancheti",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nMuskaan Sancheti’s Post\nMuskaan Sancheti\n4h If I haven't accepted your LinkedIn connection request, I promise I wasn't being rude. I just had 2,000+ pending requests, zero time, and way too much laziness. But I finally did something about it! I vibe coded my first Chrome extension that filters and accepts LinkedIn requests automatically. Zero coding background. Built it in an afternoon. What it does:\n- Accepts requests based on keywords in their bio (founder, investor, Stanford, SRCC etc.)\n- Filters by number",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nMuskaan Sancheti’s Post\nMuskaan Sancheti\n4h If I haven't accepted your LinkedIn connection request, I promise I wasn't being rude. I just had 2,000+ pending requests, zero time, and way too much laziness. But I finally did something about it! I vibe coded my first Chrome extension that filters and accepts LinkedIn requests automatically. Zero coding background. Built it in an afternoon. What it does:\n- Accepts requests based on keywords in their bio (founder, investor, Stanford, SRCC etc.)\n- Filters by number of mutual connections\n- Has a separate button to ignore everything that doesn't match after you've accepted the ones you want to This is the first thing I've ever put out publicly. It's free, open source, and rough around the edges - but it's MINE and I built it! If it breaks, DM me. I'll try to fix it. That's the whole support team right there! Hope it helps you as much as it helped me. Never thought I'd see that '0' on my connections tab! Here's to the beginning of actually building things instead of just talking about them. 🚀 Link in comments. 83\n3 Comments\nLike\nComment\nShare\nMuskaan Sancheti\n4h https://github.com/muskaan-max/linkedin-request-filter Like\nReply\nSudeesh D Shivashankar\n1h Last time we did this, auto accepting connection requests on LinkedIn triggered ban on the account. I recommend to be careful Like\nReply\n1 Reaction\nConeenika Choudhuri\n3h Nice! Muskaan Sancheti How are you getting under the LinkedIn radar, which is also blocking accounts using Chrome extensions? Like\nReply\n1 Reaction\nSee more comments To view or add a comment, sign in 29,620 followers 144 Posts\nView Profile Explore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more LinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage more content Create your free account or sign in to continue your search Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "7a54b287-0e63-40fc-b63b-1f1530562840": {
+      "title": "Build Tool to Get Hired by YC Startup · Manmohit Grewal",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nManmohit Grewal’s Post\nManmohit Grewal\n3h how to get hired by any YC startup out there: build something useful we hired an engineer 3 months ago without ever posting the role. he showed up in our inbox with a short email and a working tool the tool: a \"competitor job listing decoder\" he had built specifically for us over a weekend he pulled every job listing of our competitors in the last 6 months and reverse-engineered what they were building, where they were weak, and which markets they were focusing on the",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nManmohit Grewal’s Post\nManmohit Grewal\n3h how to get hired by any YC startup out there: build something useful we hired an engineer 3 months ago without ever posting the role. he showed up in our inbox with a short email and a working tool the tool: a \"competitor job listing decoder\" he had built specifically for us over a weekend he pulled every job listing of our competitors in the last 6 months and reverse-engineered what they were building, where they were weak, and which markets they were focusing on then he mapped it against our own roadmap and pointed out 3 wedges we weren't exploiting his email was basically: \"i built this for you over a weekend because i thought it was interesting. here's the live link. happy to walk you through what i found. if it's useful, great. if not, no worries.\" we interviewed him 4 days later and the offer came just as fast and I honestly think this is repeatable for anyone. pick a YC startup you'd kill to work at, spend a weekend building something (can even be the same job listing tool/analysis!), and send it (the underlying data - every job listing any company has posted, going back years - is now a single Crustdata API call. you don't even need to scrape! mention jobs API in our demo form and I will personally set you up with credits so you can do this) no founder on earth ignores someone who shows up with something that makes their company better 40\n1 Comment\nLike\nComment\nShare\nAjay Reddy\n3h I have tried last month... But no one recognized and still trying to build for further companies Like\nReply To view or add a comment, sign in 6,187 followers 49 Posts\nView Profile Explore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more LinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage more content Create your free account or sign in to continue your search Continue with Google\nSign in with Email or Continue with Google New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "c5ba1705-2a8d-43d2-9bde-aa269f4f96a1": {
+      "title": "Marc Andreessen: Strategic Thinking for Every Job · Andreessen Horowitz",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nAndreessen Horowitz’s Post\nAndreessen Horowitz 676,440 followers 21h Marc Andreessen on questions to ask yourself to think strategically for every job you take: 363\n12 Comments\nLike\nComment\nShare\nRick Seymour\n20h For years we have treated wastewater, tree waste, manure, landfill gas, and even wasted solar and wind electricity as disposal problems. But what if they are actually fuel?\nWhat if the next generation of American refineries are integrated energy centers that clean the air and water while producing hy",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nAndreessen Horowitz’s Post\nAndreessen Horowitz 676,440 followers 21h Marc Andreessen on questions to ask yourself to think strategically for every job you take: 363\n12 Comments\nLike\nComment\nShare\nRick Seymour\n20h For years we have treated wastewater, tree waste, manure, landfill gas, and even wasted solar and wind electricity as disposal problems. But what if they are actually fuel?\nWhat if the next generation of American refineries are integrated energy centers that clean the air and water while producing hydrogen, SAF, renewable diesel, electricity, and industrial heat?\nWhat if wastewater plants became power plants?What if forest cleanup reduced wildfire risk while creating energy?What if excess renewable electricity was converted into hydrogen instead of wasted?\nThe concept I’ve been working on, American Energy Refineries, is based on a simple idea:\nTurn waste into value.Turn pollution into products.Create clean air, clean water, and clean American energy.\nSometimes the biggest opportunities come from asking:“Why are we throwing this away and how can we profit from it?” Like\nReply\nAppMakers USA\n20h This is the kind of thinking most people only apply once they're already founders, when the highest-leverage time to practice it is years earlier. Treating every job as a free education in how an industry actually works changes what you pay attention to. You stop optimizing for the next title and start collecting the patterns that make the difference between a company that works and one that doesn't.\nThe question about underserved customers is the one we see founders skip most often. It's where almost every real opportunity lives, but it's harder to spot from the outside than from inside a working business. Like\nReply\nAlexandros Spanakis\n20h How would I start a firm like this today?Build an audience, not a funding round. How would it be different from this firm?Create the need with a turnkey solution. Why is this firm and others doing what they do?\nOut of fear and haste that they won't make it in time. What are the assumptions underneath their behavior?\nAnalyze your own \"Why\" and your objective, not your competitor. How might this industry work differently?A 180-degree strategic pivot. Which customers are being underserved?Absolutely everyone, 100%. That’s the focus. What new technologies might change things completely?\nNone. Technology is just a momentary edge. How were things working 10 years ago, today, and 10 years from now?\nWe read the past, we live the present, we define the future. If the creators of this industry were starting out today, what would they do?Learn to listen first, create second. Like\nReply\n055 Recruitment Services\n20h Curiosity changes the trajectory of careers. The people who keep asking better questions usually understand industries more deeply than those who only learn how to operate inside them. Like\nReply\nJulia Webb\n21h Learning more than what is required to do a \"good job\" in the role is a way to make yourself stand out and accelerate your career - not necessarily in title, but in influence - quicker Like\nReply\n1 Reaction\nSai Sandeep K.\n8h What part of this company or industry becomes software, what part becomes AI, and what part remains irreducibly human? Like\nReply\nSyntex [data]\n20h Most people inside an industry stop seeing the gaps because they've normalized them. The best opportunities are usually hiding in plain sight, the customer everyone decided wasn't worth building for. That's exactly how the most interesting companies start. Like\nReply\nMartin Svarc Outdated digital experience holding you back? STRV has modernized Barry’s, MLS, Gold’s Gym, The Athletic, The Pump, Mustard, Ascension, and 500+ more over 21 years. 19h … and then there are companies so unique that all of these strategic questions suddenly become secondary. Because before analyzing them, disrupting them, or reimagining them, you simply want to be part of what they are building. Like\nReply\nAbdelhakime Moueffek\n20h Exactly, having the founder pov as he did his early days, and minding at the same time the job current scope and responsibilities. Like\nReply\nRaphael Tan\n21h A question I’ve found useful: “Will this compound over time?” The best decisions usually build leverage, skills, and trust long after the initial outcome. Like\nReply\nSee more comments To view or add a comment, sign in 676,440 followers View Profile More from this author\nOpen roles with founders hailing from Uber, Google DeepMind, X, and Stanford GSB\nAndreessen Horowitz 6d\nChariot, Petual, and Replit are hiring\nAndreessen Horowitz 1w\nCursor, Gamma, and Inferact are hiring right now\nAndreessen Horowitz 2w\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more LinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California"
+    },
+    "b1c4f2e5-345d-4ba9-9e2a-b8c23219a563": {
+      "title": "7 Product Management Interview Prep Cases · Mudra Surana",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nMudra Surana’s Post\nMudra Surana\n3h Product management is always been about solving the right questions instead of solving everything. You don’t need 10 courses to crack PM interviews. You need the right cases at the right time. Here are 7 that will genuinely level up your product thinking: - Improve WhatsApp\n- Design an Audio Product for Meta\n- Design a Social Video Feature\n- Instagram Viewership Drop (Root Cause)\n- Meta Fitness Strategy Case\n- Build a Parking Solution (Google Maps)\n- Grow ChatGPT Usage Solv",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nMudra Surana’s Post\nMudra Surana\n3h Product management is always been about solving the right questions instead of solving everything. You don’t need 10 courses to crack PM interviews. You need the right cases at the right time. Here are 7 that will genuinely level up your product thinking: - Improve WhatsApp\n- Design an Audio Product for Meta\n- Design a Social Video Feature\n- Instagram Viewership Drop (Root Cause)\n- Meta Fitness Strategy Case\n- Build a Parking Solution (Google Maps)\n- Grow ChatGPT Usage Solve 1 every day.\nThink deeply.\nThat’s how you start thinking like a PM. 💡Make sure to save this post. 38\n3 Comments\nLike\nComment\nShare\nKatayayni sahu\n51m Thanks for sharing Like\nReply\nPreet Surana\n2h Interesting Like\nReply\nSachin Sharma\n2h Good set of cases. PM growth really comes from practicing real problems repeatedly and learning how to think through trade-offs. Mudra Surana Like\nReply\nSee more comments To view or add a comment, sign in 69,869 followers 582 Posts\nView Profile Explore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more LinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage more content Create your free account or sign in to continue your search Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy."
+    },
+    "95d76b05-fb0a-4934-b3f3-972a3bc3b4b5": {
+      "title": "AI Hedge Fund Feature Development Update · Vandit Gandotra",
+      "content_snippet": "I just spent a week inside one of the impressive open-source AI Hedge Fund projects on GitHub. @virattt",
+      "full_content_text": "I just spent a week inside one of the impressive open-source AI Hedge Fund projects on GitHub. @virattt"
+    },
+    "2474e594-401f-4810-8eb4-ba70e91e81bc": {
+      "title": "Page Not Found Error Message",
+      "content_snippet": "選擇語言\nBahasa Indonesia (Bahasa Indonesia)\nBahasa Malaysia (Malay)\nČeština (Czech)\nDansk (Danish)\nDeutsch (German)\nEnglish (English)\nEspañol (Spanish)\n繁體中文 (Chinese (Traditional))\nFrançais (French)\n한국어 (Korean)\nItaliano (Italian)\n简体中文 (Chinese (Simplified))\nNederlands (Dutch)\n日本語 (Japanese)\nNorsk (Norwegian)\nPolski (Polish)\nPortuguês (Portuguese)\nRomână (Romanian)\nРусский (Russian)\nSvenska (Swedish)\nTagalog (Tagalog)\nภาษาไทย (Thai)\nTürkçe (Turkish)\nالعربية (Arabic)\nPage not found\nUh oh, we can’t seem to find the page you’re looking for. Try going back to the previous page or see our Help Center",
+      "full_content_text": "選擇語言\nBahasa Indonesia (Bahasa Indonesia)\nBahasa Malaysia (Malay)\nČeština (Czech)\nDansk (Danish)\nDeutsch (German)\nEnglish (English)\nEspañol (Spanish)\n繁體中文 (Chinese (Traditional))\nFrançais (French)\n한국어 (Korean)\nItaliano (Italian)\n简体中文 (Chinese (Simplified))\nNederlands (Dutch)\n日本語 (Japanese)\nNorsk (Norwegian)\nPolski (Polish)\nPortuguês (Portuguese)\nRomână (Romanian)\nРусский (Russian)\nSvenska (Swedish)\nTagalog (Tagalog)\nภาษาไทย (Thai)\nTürkçe (Turkish)\nالعربية (Arabic)\nPage not found\nUh oh, we can’t seem to find the page you’re looking for. Try going back to the previous page or see our Help Center for more information\nGo to your feed © 2022 User Agreement Privacy Policy Community Guidelines Cookie Policy Copyright Policy Guest Controls"
+    },
+    "bbec9366-3e5c-41be-85ed-b0bb286bce57": {
+      "title": "AI Matches Flats/Flatmates: Bengaluru.rent Success · Harshit Anand",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nHarshit Anand’s Post\nHarshit Anand\n3w Edited Vibe coded www.bengaluru.rent: ₹150 Cr+ pinned in 2 weeks. And now- flat & flatmate matching is live. All done by claude. And the matching engine is Claude — an AI agent moonlighting as your broker, running in production, charging exactly ₹0 for the privilege. Quietly inching toward a consumer product where 90%+ of the heavy lifting is Claude. Here's what happens when you drop a pin:\n→ Drop a pin with your prefs\n→ Claude matches you nightly on distance, budget and",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nHarshit Anand’s Post\nHarshit Anand\n3w Edited Vibe coded www.bengaluru.rent: ₹150 Cr+ pinned in 2 weeks. And now- flat & flatmate matching is live. All done by claude. And the matching engine is Claude — an AI agent moonlighting as your broker, running in production, charging exactly ₹0 for the privilege. Quietly inching toward a consumer product where 90%+ of the heavy lifting is Claude. Here's what happens when you drop a pin:\n→ Drop a pin with your prefs\n→ Claude matches you nightly on distance, budget and compatibility\n→ One email. Real contacts. No broker, some waiting for connect(soon to disappear). This is AI agents in production — 6 hours of daily grind compressed into a skill file and a cron trigger. Claude handles it. Also- shoutout to Casco (YC X25) for flagging a few IP security issues (non-fatal), which got resolved. If you reckon www.bengaluru.rent could help someone you know hunting in Bangalore — a friend, colleague, relative — please share the word. Every new pin makes the next match sharper for everyone. On workshop, allow me sometime to figure out logistics. 2,359\n117 Comments\nLike\nComment\nShare\nHarshit Anand\n3w 100+ matches done today via the cron +claude job. hoping few of these turn into real flatmate/ tenant arrangement! Like\nReply\n1 Reaction\nArpan Shukla\n3w Harshit Anand Vibecoded ! I have pinned a flat at the price of 5000 , 500sqft is it fully furnished. Is it possible at 5000 a flat . In email I written claud*** and name also . Is this really helpful . No authentication no verification while listing a damm bug . How you decide the price is correct or not claude uses a formula by own 10 rps per sqrt is it possible in Bengaluru What about the reality someone plotted on the main road . Videcoded app how it' s helpful If I am writing wrong mail and phone number who you will verify. If I put my freinds number I my place will that will not create a problem What i believe vibecoders are good but while building a saas product for community we can take help from ai but not ai is designing the app . What's your opinion sir Vinit Kumar . What else we can do put a map as usual while pinimg need authentication and photos of flat and put integrity in database that should not point on road highways . categories each flat based on diff category and put different integrity on each category. If anyone listed any flat verify his listing anyhow verification will be needed\nCeo reply claude is taking job don't have enough knowledge what will be done in future Vinit Kumar Like\nReply\nSagar Meisheri\n3w Loved the concept. But site has trust issues. I was able to create a spam listing with fake email and phone number. Please add stricter guardrails and safety features. Happy to discuss more in DM. Like\nReply\n1 Reaction\nBugata Sai Swaroop\n3w how did you do the listing ? or it is a market place Like\nReply\nBhanu Pratap Seth 🇮🇳\n3w Really like this idea!! crowd-sourced rent data can bring great transparency One concern though: if brokers start adding multiple pins with inflated rents, it could quickly mislead users. Maybe a few simple checks can help:\n• Limit how many rents one user can add\n• Add a “verified” badge for trusted data Like\nReply\n23 Reactions\nShishir Modur\n3w Harshit Anand - superb product that solves a genuine pain point. Don't know if this is there in your product roadmap - but I've always wanted to see a \"Rate my Landlord\" service as well that could show bubble up good landlords and flag the bad ones. This could also have an option to chat with previous renters to get an idea about the property and landlord - sort of a background check on the landlord. I feel this is a huge missing piece in the entire renting experience in India. Like\nReply\n38 Reactions\nAnandesh Sharma\n3w Nightly cron plus a skill file replacing a 6-hour manual grind is genuinely the cleanest agent architecture for this problem. The real test comes when preferences are ambiguous (\"cozy\" means very different things to very different people). On Definable, we handle that with memory that refines user prefs across sessions, so the agent gets sharper, not just faster. Like\nReply\nKrishna Akhil Allumolu\n3w Just curious how you are managing the cost for this at the moment? Is it all on you, or are there any plans later on to see how you plan to offset the cost, considering it can get quite expensive with the number of hits per day becoming higher? Like\nReply\n2 Reactions\nAnirban Santra\n2w Excellent... Hope brokers don't start posting though. It'll defeat the full purpose then. Maybe a layer of check asking only if you have a linkedin profile then only youcan post would help a ton, assuming brokers generally don't have LinkedIn profile. Or asking people to upvote the rent would help. None mostly will upvote the exorbitant advertised renta then. Like\nReply\nSee more comments To view or add a comment, sig"
+    },
+    "8cb09fc9-b0eb-42db-80fa-247288b6cfb9": {
+      "title": "Open-Source AI Agent System for Claude Code · Alex Cinovoj",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nAlex Cinovoj’s Post\nAlex Cinovoj\n8h\n\nYour Claude Code setup is incomplete.\n\nYou're missing 27 agents, 64 skills, and 33 commands.\n\nAn Anthropic hackathon winner just open-sourced everything.\n\n10 months of real product development.\nRefined in production.\nNow free.\n\nWhat's inside:\n\n→ 27 agents (plan, review, fix builds, security audits)\n→ 64 skills (TDD, token optimization, memory persistence)\n→ 33 commands (/plan, /tdd, /security-scan, /refactor-clean)\n→ AgentShield: 1,282 security tests, 98% coverage\n\n60% doc",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nAlex Cinovoj’s Post\nAlex Cinovoj\n8h\n\nYour Claude Code setup is incomplete.\n\nYou're missing 27 agents, 64 skills, and 33 commands.\n\nAn Anthropic hackathon winner just open-sourced everything.\n\n10 months of real product development.\nRefined in production.\nNow free.\n\nWhat's inside:\n\n→ 27 agents (plan, review, fix builds, security audits)\n→ 64 skills (TDD, token optimization, memory persistence)\n→ 33 commands (/plan, /tdd, /security-scan, /refactor-clean)\n→ AgentShield: 1,282 security tests, 98% coverage\n\n60% documented cost reduction.\n\nWorks on Claude Code, Cursor, OpenCode, Codex CLI.\n\nThe barrier to production-grade AI coding used to be:\n→ Building your own agent infrastructure\n→ Months of trial and error\n→ Security as an afterthought\n\nNow it's a git clone.\n\nStop building from scratch.\n\nSomeone already did the hard work.\n\nRepo: https://lnkd.in/gjG-3XdK\n\nWhat would you add to your workflow first?\n\n🙏 Follow for more production agent insights.\n♻️ Repost if this belongs in a developer's bookmarks.\n\n164\n38 Comments\nLike\nComment\nShare\nAlex Cinovoj\n8h\n\n📌 The interesting part here is not “27 agents.” It is that the repo has roles, skills, commands, and security tests bundled as a repeatable operating layer. That is the difference between using Claude Code casually and turning it into a real engineering workflow.\n\nLike\nReply\n8 Reactions\nAlex Cinovoj\n8h\n\n📌 This is the kind of repo I would study before copying. The value is in the architecture: planner, reviewer, security pass, TDD loop, memory, and token discipline. Clone it if useful, but steal the system design either way. Main driver here at Persyn.ai. \n\nLike\nReply\n9 Reactions\nondrej sramek, SSCP\n\nCyber Security Consultant @ DNS a.s. | Runtime Governance for AI Full Stack R&D\n\n3h\n\nImpressive work. \n\nWe've been running a similar identity-layer approach with CLAUDE.md for 50+ days in production — but focused on behavioral continuity across sessions rather than coding optimization (altthough we code).\n\nThe AgentShield is exactly what's been missing from our security audit pipeline (i have created similar on openclaw, but since AP now charges blood money for using it, i stopped developing there).\n\nTwo complementary angles othe same insight: the context window is the new programming interface.\n\nQuestion: have you observed behavioral consistency patterns emerging across sessions with the same CLAUDE.md? \n\nWe're seeing stable \"personality\" convergence that persists across model swaps — gonna publish a paper on it this week.\n\nLike\nReply\n1 Reaction\nLearning Byte\n2h\n\nWorth noting for anyone planning to install: the OSS layer has actually grown — it’s closer to 47 agents / 181 skills / 79 commands now, with 102 security rules in AgentShield. v1.9 added selective install so you can pull just the components you need instead of cloning the whole system.\n\nBigger lesson though: the scaffold around the model shapes behaviour as much as the model itself. Most teams obsess over which LLM to pick and ignore the harness — this repo flips that.\n\nLike\nReply\n1 Reaction\nKevin Benoit\n8h\n\nFrom an investor lens, this is the part that matters: reusable engineering infrastructure. The repo itself is useful, but the bigger signal is that AI coding is moving from individual productivity hack to repeatable team operating system.\n\nLike\nReply\n3 Reactions\nSelim Erünkut\n5h\n\nThe 98% coverage on security tests is impressive. It's one thing for an agent to write code, but another for it to be production-ready. The tricky part is defining the quality gate for human review. Where do you draw the line between autonomous refactoring and a required human sign-off?\n\nLike\nReply\n1 Reaction\nShane Spencer\n8h\n\nThis is the exact layer most builders end up creating the hard way after enough broken sessions. Agents, skills, commands, TDD loops, security checks, and token discipline are not “extras,” they are what make Claude Code usable on real projects instead of just fun demos.\n\nLike\nReply\n1 Reaction\nJose Luis Flores® ☁\n6h\n\nWith so many repos and open-source projects, everybody in the world is collaborating to make it more efficient, from AI prompting to Claude skills. Loving it \n\nLike\nReply\n1 Reaction\nKelly Chong\n4h\n\nI am not a developer but worth to keep it..\n\nLike\nReply\n1 Reaction\nMlke Mkle\n4h\n\n@so great.xy\n\nLike\nReply\n1 Reaction\nSee more comments\n\nTo view or add a comment, sign in\n\n50,003 followers\n\n871 Posts\n 40 Articles\nView Profile  Follow\nMore from this author\nAutomation Vibes: The Sunday Catch-Up\nAlex Cinovoj  3w\nAutomation Vibes: The V2 Launch, The $48B Builder War, and the Vibe Coding Explosion!\nAlex Cinovoj  4w\nAutomation Vibes Weekly: The No-Camera Content Revolution\nAlex Cinovoj  1mo\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more \nLinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie P"
+    },
+    "864664e6-11db-41a6-8b02-7eef0db5fa1e": {
+      "title": "Junior New Grad's AI System for Jane Street Role · SemiAnalysis",
+      "content_snippet": "Agree & Join LinkedIn\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nSkip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now \nSemiAnalysis’ Post\nSemiAnalysis\n\n38,091 followers\n\n6h\nReport this post\n\n🚨 A junior new grad at Jane Street just locked in & signed a $220K–$600K role. 🚨🚀🔥 Not because he worked harder. Because he built an agentic AI system that uses JAX & Mesh-TF to chews through trillions of data points while entire teams are still loading their spreadsheets. He just dropped a 1-hour br",
+      "full_content_text": "Agree & Join LinkedIn\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nSkip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now \nSemiAnalysis’ Post\nSemiAnalysis\n\n38,091 followers\n\n6h\nReport this post\n\n🚨 A junior new grad at Jane Street just locked in & signed a $220K–$600K role. 🚨🚀🔥 Not because he worked harder. Because he built an agentic AI system that uses JAX & Mesh-TF to chews through trillions of data points while entire teams are still loading their spreadsheets. He just dropped a 1-hour breakdown of the exact system: 🟠 how he mines massive datasets most people don't even know exist 🟠 how AI catches patterns the human brain physically can't 🟠 how raw data becomes real trades and real decisions 🟠 how you can build the same thing from scratch Kill the TikTok/Reels/XHS scrolling tonight. This one hour will do more for your career than the last six months of scrolling\n\n   102 4 Comments\nLike Comment\nShare\nCopy\nLinkedIn\nFacebook\nX\nGhassen Fatnassi 6h\nReport this comment\n\ncheck his x account , he’s been pushing back on this recycled misinformation thread for a while now https://x.com/cHHillee\n\nLike\nReply\n5 Reactions 6 Reactions\n\nTo view or add a comment, sign in\n\n38,091 followers\n\nView Profile Follow\nMore from this author\nHuawei and Pangu Ultra Mixture of Experts (MoE)\nSemiAnalysis 10mo\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nTechnology\nLeadership\nEcommerce\nUser Experience\nShow more Show less\nLinkedIn © 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nالعربية (Arabic)\nবাংলা (Bangla)\nČeština (Czech)\nDansk (Danish)\nDeutsch (German)\nΕλληνικά (Greek)\nEnglish (English)\nEspañol (Spanish)\nفارسی (Persian)\nSuomi (Finnish)\nFrançais (French)\nहिंदी (Hindi)\nMagyar (Hungarian)\nBahasa Indonesia (Indonesian)\nItaliano (Italian)\nעברית (Hebrew)\n日本語 (Japanese)\n한국어 (Korean)\nमराठी (Marathi)\nBahasa Malaysia (Malay)\nNederlands (Dutch)\nNorsk (Norwegian)\nਪੰਜਾਬੀ (Punjabi)\nPolski (Polish)\nPortuguês (Portuguese)\nRomână (Romanian)\nРусский (Russian)\nSvenska (Swedish)\nతెలుగు (Telugu)\nภาษาไทย (Thai)\nTagalog (Tagalog)\nTürkçe (Turkish)\nУкраїнська (Ukrainian)\nTiếng Việt (Vietnamese)\n简体中文 (Chinese (Simplified))\n正體中文 (Chinese (Traditional))\nLanguage\nSign in to view more content\n\nCreate your free account or sign in to continue your search\n\nEmail or phone\n\nPassword\n Show\n\nForgot password? Sign in\nSign in with Email\n\nor\n\nNew to LinkedIn? Join now\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\n🚨 A junior new grad at Jane Street just locked in &amp; signed a $220K–$600K role. 🚨🚀🔥 \n\nNot because he worked harder. Because he built an agentic AI system that uses JAX &amp; Mesh-TF to chews through trillions of data points while entire teams are still loading their spreadsheets.\n\nHe just dropped a 1-hour breakdown of the exact system:\n\n🟠 how he mines massive datasets most people don"
+    },
+    "5c6b5a82-698b-4fec-8492-5171e9b717c5": {
+      "title": "Openclaw Memory System | Manthan Gupta",
+      "content_snippet": "Agree & Join LinkedIn\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nSkip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now \nManthan Gupta’s Post\nManthan Gupta\n22m\nReport this post\n\nOpenclaw Memory System\n\n 2\nLike Comment\nShare\nCopy\nLinkedIn\nFacebook\nX\n\nTo view or add a comment, sign in\n\n10,552 followers\n\n364 Posts\nView Profile Connect\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nTechnology\nLeadership\nEcommerce\nUser Ex",
+      "full_content_text": "Agree & Join LinkedIn\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nSkip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in Join now \nManthan Gupta’s Post\nManthan Gupta\n22m\nReport this post\n\nOpenclaw Memory System\n\n 2\nLike Comment\nShare\nCopy\nLinkedIn\nFacebook\nX\n\nTo view or add a comment, sign in\n\n10,552 followers\n\n364 Posts\nView Profile Connect\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nTechnology\nLeadership\nEcommerce\nUser Experience\nShow more Show less\nLinkedIn © 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nالعربية (Arabic)\nবাংলা (Bangla)\nČeština (Czech)\nDansk (Danish)\nDeutsch (German)\nΕλληνικά (Greek)\nEnglish (English)\nEspañol (Spanish)\nفارسی (Persian)\nSuomi (Finnish)\nFrançais (French)\nहिंदी (Hindi)\nMagyar (Hungarian)\nBahasa Indonesia (Indonesian)\nItaliano (Italian)\nעברית (Hebrew)\n日本語 (Japanese)\n한국어 (Korean)\nमराठी (Marathi)\nBahasa Malaysia (Malay)\nNederlands (Dutch)\nNorsk (Norwegian)\nਪੰਜਾਬੀ (Punjabi)\nPolski (Polish)\nPortuguês (Portuguese)\nRomână (Romanian)\nРусский (Russian)\nSvenska (Swedish)\nతెలుగు (Telugu)\nภาษาไทย (Thai)\nTagalog (Tagalog)\nTürkçe (Turkish)\nУкраїнська (Ukrainian)\nTiếng Việt (Vietnamese)\n简体中文 (Chinese (Simplified))\n正體中文 (Chinese (Traditional))\nLanguage\nJoin now to view more content\n\nCreate your free account or sign in to continue your search\n\nEmail or phone\n\nPassword\n Show\n\nForgot password? Sign in\nJoin with email\n\nor\n\nAlready on LinkedIn? Sign in\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nOpenclaw Memory System"
+    },
+    "a28601a4-6e39-403f-a8df-7911fd8621dd": {
+      "title": "I built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together!… | Anoop Nair",
+      "content_snippet": "I built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together!… | Anoop Nair\n\nI built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together! \n\nWhile working on developing my very own personal",
+      "full_content_text": "I built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together!… | Anoop Nair\n\nI built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together! \n\nWhile working on developing my very own personal"
+    },
+    "a535471e-ff76-4d32-85c6-18af29841a15": {
+      "title": "Startup Advice: AI vs. Non-AI Opportunities · Paul Graham",
+      "content_snippet": "The biggest opportunity for would-be startup founders is AI. But the most underpriced opportunity is probably non-AI ideas. So if you have a good non-AI idea, go for it, because everyone else is going to overlook it. &mdash; Paul Graham (@paulg) April 24, 2026",
+      "full_content_text": "The biggest opportunity for would-be startup founders is AI. But the most underpriced opportunity is probably non-AI ideas. So if you have a good non-AI idea, go for it, because everyone else is going to overlook it. &mdash; Paul Graham (@paulg) April 24, 2026"
+    },
+    "caf6c8ef-06e6-468e-8834-c6b63e27bccb": {
+      "title": "I did it.\n\nI open sourced a Clay alternative.\n\nYesterday i live onboarded hundreds of people to what i consider to be the state of the art GTM operating system.\n\nI don&amp;#39;t say that because i built it… | Othmane Khadri | 59 comments",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nJoin now\nSign in\nOthmane Khadri’s Post\nOthmane Khadri\n\nEarleads•16K followers\n\n2h\n\nI did it.\n\nI open sourced a Clay alternative.\n\nYesterday i live onboarded hundreds of people to what i consider to be the state of the art GTM operating system.\n\nI don't say that because i built it. I say that because i use it every single day to run my own go to market motion and i wouldn't accept less than the best.\n\nAnd 100s of people think the same. They all tried to join the session yesterday but google meet said no.\n\nMy inbox blew up with",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nJoin now\nSign in\nOthmane Khadri’s Post\nOthmane Khadri\n\nEarleads•16K followers\n\n2h\n\nI did it.\n\nI open sourced a Clay alternative.\n\nYesterday i live onboarded hundreds of people to what i consider to be the state of the art GTM operating system.\n\nI don't say that because i built it. I say that because i use it every single day to run my own go to market motion and i wouldn't accept less than the best.\n\nAnd 100s of people think the same. They all tried to join the session yesterday but google meet said no.\n\nMy inbox blew up with messages from people who couldn't get in, asking if there was a recording, asking if they missed their shot.\n\nYou didn't miss anything.\n\nI compiled everything into one resource:\n\n1) The open source repo on GitHub\n2) The full recording of yesterday's session\n3) Access to a private GTM community (free)\n\nThe recording alone walks you through how i prospect, enrich, qualify, and launch campaigns from a single chat interface. \n\nThat's the whole GTM motion. In one place. With your own data, your own APIs, your own keys.\n\nDon't know about you but i genuinely think this is going to set the standard for how GTM gets done from now on.\n\nComment YALC and i'll send you the resource page with everything.\n\n(we must be connected first)\n\nPs: If you were in the attendees list and couldn’t attend, check your emails you received the ressource already.\n\nPps: For those who were with us what did you think about Yalc.ai? \n\n31\n59 Comments\nLike\nComment\nShare\nSalim Sraj سليم سراج\n\nPhantomBuster•10K followers\n\n2h\n\nIt was super coollll 🤙🏼🤙🏼🤙🏼\n\nLike\nReply\n1 Reaction\nYassine Tabouti\n\nLAUNCH Rhein-Main•3K followers\n\n1h\n\nhow it felt being one of the 100 who got in \n\nLike\nReply\n2 Reactions\nValentin Klein\n\ntalabat•6K followers\n\n4m\n\nYALC \n\nLike\nReply\nOmar Douiri\n\nZyplow•5K followers\n\n5m\n\nYalc \n\nLike\nReply\nSabahudin Murtić\n\nSM - AI Growth Consulting•19K followers\n\n10m\n\nGreat session man\n\nI am inspired\n\nLike\nReply\nBrenton Higgins\n\nCribl•2K followers\n\nNow\n\nYalc\n\nLike\nReply\nAlexandre Contador\n\nGrowth with Alex•25K followers\n\n6m\n\nYALC \n\nLike\nReply\nDavid Small\n\nEarleads•1K followers\n\n2h\n\nPut up a hand 👋 if you were one of the 100 who made it in ! \n\nLike\nReply\n6 Reactions\nMuhammad E.\n\nWebevis Technologies•3K followers\n\n3m\n\nYalc\n\nLike\nReply\nSerge Baudrillart 悠扬\n\nSwissTech Community•5K followers\n\n23m\n\nyalc!!\n\nLike\nReply\nSee more comments\n\nTo view or add a comment, sign in\n\n15,757 followers\n\n1,012 Posts\n 3 Articles\nView Profile  Connect\nMore from this author\nBlockchain Trilemma\nOthmane Khadri  3y\nNFT’s:Beyond the hype\nOthmane Khadri  3y\nTerraLuna, the Biggest Crypto-Crash In history: 6 Lessons\nOthmane Khadri  3y\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more \nLinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage\nJoin now to view more content\n\nCreate your free account or sign in to continue your search\n\nJoin with email\n\nor\n\nAlready on LinkedIn? Sign in\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nI did it.\n\nI open sourced a Clay alternative.\n\nYesterday i live onboarded hundreds of people to what i consider to be the state of the art GTM operating system.\n\nI don"
+    },
+    "995861f8-a064-45a9-b335-8b3f1c9e4188": {
+      "title": "How to build an app today that people actually use",
+      "content_snippet": "I started building an app 90 days ago Today it makes ~$4000 MRR Here&#39;s what I would tell myself if I could go back: pic.twitter.com/hxPaST3nw4 &mdash; Gabriel (@gabriel_mlx) April 15, 2026",
+      "full_content_text": "I started building an app 90 days ago Today it makes ~$4000 MRR Here&#39;s what I would tell myself if I could go back: pic.twitter.com/hxPaST3nw4 &mdash; Gabriel (@gabriel_mlx) April 15, 2026"
+    },
+    "4b7ec74c-376d-46c7-bdc1-42d89e6a0e11": {
+      "title": "How to build service as a software",
+      "content_snippet": "https://t.co/2THN8zmv9S &mdash; Alex Vacca (@itsalexvacca) April 15, 2026",
+      "full_content_text": "https://t.co/2THN8zmv9S &mdash; Alex Vacca (@itsalexvacca) April 15, 2026"
+    },
+    "46e71c77-3133-4ebe-a8cc-f6cc329f8c0b": {
+      "title": "Agents are the new apps in SaaS · Greg Isenberg",
+      "content_snippet": "agents are the new apps the dirty secret of the SaaS era is that the software never actually worked. it was always 70% product, 30% the specific person in your company who knew how to make it behave. that person was called a &quot;power user&quot; they were actually just a human patch… &mdash; GREG ISENBERG (@gregisenberg) April 15, 2026",
+      "full_content_text": "agents are the new apps the dirty secret of the SaaS era is that the software never actually worked. it was always 70% product, 30% the specific person in your company who knew how to make it behave. that person was called a &quot;power user&quot; they were actually just a human patch… &mdash; GREG ISENBERG (@gregisenberg) April 15, 2026"
+    },
+    "c894a7e0-d909-4ed5-b800-4dd4c91e9387": {
+      "title": "Akshay Pachaar's Shared Link · Akshay Pachaar",
+      "content_snippet": "https://t.co/X7JmlflF3U &mdash; Akshay 🚀 (@akshay_pachaar) April 13, 2026",
+      "full_content_text": "https://t.co/X7JmlflF3U &mdash; Akshay 🚀 (@akshay_pachaar) April 13, 2026"
+    },
+    "80d8c374-c80b-44b2-b40a-b22503cb0e64": {
+      "title": "McKinsey Model Sales Advice for Early-Stage Startups · Chris Pisarski",
+      "content_snippet": "one of the best sales advice we picked up during YC is the &quot;McKinsey Model&quot; a lot of deals at early-stage startups die for the same reason: your champion is afraid to advocate for your product if they push for it internally and it doesn&#39;t work out, their job is on the line so… &mdash; Chris Pisarski (@chrispisarski) April 14, 2026",
+      "full_content_text": "one of the best sales advice we picked up during YC is the &quot;McKinsey Model&quot; a lot of deals at early-stage startups die for the same reason: your champion is afraid to advocate for your product if they push for it internally and it doesn&#39;t work out, their job is on the line so… &mdash; Chris Pisarski (@chrispisarski) April 14, 2026"
+    },
+    "cf7a796c-4794-42a6-b864-1b0d8f827358": {
+      "title": "Reads with Ravi",
+      "content_snippet": "Dan Koe on how 6 months of deep work can put you years ahead: “The easiest way to get ahead in life is to commit to a period of skill development. 6-12 months. Pure focus for 2-4 hours a day. Learning and building. Not just binge watching tutorials, but creating quality projects… &mdash; Reads with Ravi (@readswithravi) April 14, 2026",
+      "full_content_text": "Dan Koe on how 6 months of deep work can put you years ahead: “The easiest way to get ahead in life is to commit to a period of skill development. 6-12 months. Pure focus for 2-4 hours a day. Learning and building. Not just binge watching tutorials, but creating quality projects… &mdash; Reads with Ravi (@readswithravi) April 14, 2026"
+    },
+    "43afff63-8059-4b45-8f7d-3f343a1326e3": {
+      "title": "14 YouTube Channels for Startup Founders · Yurii Rebryk",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nYurii Rebryk’s Post\nYurii Rebryk\n11h  Edited\n\nYouTube is a free university for startup founders.\n\nThese 14 channels will teach you more than any startup accelerator:\n\nThey were a huge help in building the first versions of Fluently (AI English tutor, GetFluently.app) and raising our first funds!\n\n1.) Y Combinator: https://lnkd.in/dd7dKXX8\nLearn directly from YC partners and founders on building, launching, fundraising, and surviving early-stage chaos.\n\n2.) 20VC by Harry Stebbings: https://lnkd.in/dZ8PqVQR\nInt",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nSign in\nJoin now\nYurii Rebryk’s Post\nYurii Rebryk\n11h  Edited\n\nYouTube is a free university for startup founders.\n\nThese 14 channels will teach you more than any startup accelerator:\n\nThey were a huge help in building the first versions of Fluently (AI English tutor, GetFluently.app) and raising our first funds!\n\n1.) Y Combinator: https://lnkd.in/dd7dKXX8\nLearn directly from YC partners and founders on building, launching, fundraising, and surviving early-stage chaos.\n\n2.) 20VC by Harry Stebbings: https://lnkd.in/dZ8PqVQR\nInterviews with top founders, VCs, and operators on startup growth, fundraising, and how great companies are built.\n\n3.) Lenny Rachitsky's Podcast: https://lnkd.in/d59ZwD67\nThe best product and growth lessons from leaders at top tech companies, with specific frameworks you can actually apply.\n\n4.) Starter Story by Pat Walls: https://lnkd.in/dYfF28ms\nDetailed interviews with solo founders and bootstrappers who built $1K → $1M+ businesses, with transparent revenue, tactics, and mistakes.\n\n5.) Greg Isenberg's channel: https://lnkd.in/djMVJRDm\nPractical insights on AI opportunities, community-led products, and how to spot promising startup ideas early.\n\n6.) Marc Lou's channel: https://lnkd.in/d3B_Krbx\nA solo founder pf 25+ startups documenting how he launches profitable SaaS products, validates ideas fast, and grows without VC.\n\n7.) Foundr: https://lnkd.in/dsRUVC9M\nTactical interviews with successful founders on launching, marketing, and scaling a business from the ground up.\n\n8.) Masters of Scale: https://lnkd.in/d6BqditJ\nIconic founders and business leaders share the strategies and decisions behind scaling world-changing companies.\n\n9.) My First Million: https://lnkd.in/dfUGZfYQ\nSam Parr and Shaan Puri break down business ideas, market gaps, and trends to show how entrepreneurs think.\n\n10.) EO Studio’s channel: https://lnkd.in/d9F73GNN\nA global media platform sharing founders’ journeys through storytelling, plus ideas, resources, and infrastructure for next-generation builders.\n\n11.) Peter Yang’s channel: https://lnkd.in/gCqrb4Pi\nEx-TikTok PM sharing practical tips on building AI products that people want and actually use.\n\n12.) South Park Commons: https://lnkd.in/gyBUh49W\nFounders, researchers, and operators share thoughtful lessons on building startups, especially in AI and deep tech.\n\n13.) a16z: https://lnkd.in/dE7hBywS\nDeep dives on tech, AI, markets, and startup trends from one of Silicon Valley’s most influential VC firms.\n\n14.) Lex Fridman podcast: https://lnkd.in/gyibMM_y \nLong-form conversations with founders, scientists, engineers, and thinkers on technology, startups, and big ideas.\n\nWhat channels did I miss?\n\n--\n📌 Save this list and share with other founders in your network!\n\n241\n33 Comments\nLike\nComment\nShare\nStanislav Beliaev\n11h\n\nI'dd also add Superwall'channel, super useful if you're building a mobile app and figuring out monetization\n\nLike\nReply\n4 Reactions\nFluently: AI English tutor\n11h\n\nYC channel is the real gem here! They literally share everything they teach in the batch for free on youtube. \n\nNo reason not to watch and start building 😉 \n\nLike\nReply\n3 Reactions\nGeorge Trendsten\n11h\n\nSolid list, subscribed to a few new ones. Thanks for sharing!\n\nLike\nReply\nParth Makwana\n18m\n\nSolid curation. It is helpful to see which specific channels actually helped you build Fluently and raise funds.\n\nLike\nReply\nPankaj Singh\n3h\n\nGood reminder that a lot of the “edge” now comes from how well you curate, not just what’s available.\n\nLike\nReply\nVladimir Druts\n7h\n\nThe real curriculum starts when your first customer churns and doesn't tell you why. No channel can prepare you for that silence.\n\nLike\nReply\nAydın Güneş\n11h\n\nLearning directly from platforms like YouTube can be a useful for startup founders. I'm also leveraging focused online tools in my niche to boost genuine engagement while avoiding the norms of automated responses.\n\nLike\nReply\nFahad Maqbool\n1h\n\nAppreciate this curated list YouTube really has become a powerful learning hub for founders, especially when channels like Y Combinator and a16z openly share frameworks and real startup experiences.\n\nLike\nReply\nShahoriar Sakib\n11h\n\nDiscovering insights from platforms like YouTube can be a game-changer for startup founders. By harnessing specialized online tools, I'm fostering genuine engagement that transcends automated responses.\n\nLike\nReply\nBasia Kubicka\n9h\n\nYouTube has honestly become the “unofficial MBA” for builders.\n\nLike\nReply\nSee more comments\n\nTo view or add a comment, sign in\n\n130,503 followers\n\n469 Posts\nView Profile  Connect\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more \nLinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage\nJoin now to view m"
+    },
+    "f59b5fbf-32cf-4581-b5c0-be2b034d23cf": {
+      "title": "Lunar",
+      "content_snippet": "An ex-Anthropic engineer told me something at a party he probably shouldn&#39;t have. It was in SF. Someone&#39;s rooftop. I mentioned I run trading agents on Claude. He went quiet. &quot;You&#39;re doing it wrong. Everyone is&quot; I asked what he meant. &quot;Claude is a runtime. Not a chatbox.… https://t.co/fMAZYRcrfT pic.twitter.com/nMAZQsOEVd &mdash; Lunar (@LunarResearcher) April 12, 2026",
+      "full_content_text": "An ex-Anthropic engineer told me something at a party he probably shouldn&#39;t have. It was in SF. Someone&#39;s rooftop. I mentioned I run trading agents on Claude. He went quiet. &quot;You&#39;re doing it wrong. Everyone is&quot; I asked what he meant. &quot;Claude is a runtime. Not a chatbox.… https://t.co/fMAZYRcrfT pic.twitter.com/nMAZQsOEVd &mdash; Lunar (@LunarResearcher) April 12, 2026"
+    },
+    "77131284-3b34-4e3d-b03c-83f5a07306a8": {
+      "title": "Sarah Wooders' Social Media Post · Sarah Wooders",
+      "content_snippet": "https://t.co/ir45C3PIb1 &mdash; Sarah Wooders (@sarahwooders) April 3, 2026",
+      "full_content_text": "https://t.co/ir45C3PIb1 &mdash; Sarah Wooders (@sarahwooders) April 3, 2026"
+    },
+    "f44cde0f-f2f4-4fa3-bdee-b090933e0daa": {
+      "title": "Your Harness, Your Memory ",
+      "content_snippet": "https://t.co/aZnKZ1SVXB &mdash; Harrison Chase (@hwchase17) April 11, 2026",
+      "full_content_text": "https://t.co/aZnKZ1SVXB &mdash; Harrison Chase (@hwchase17) April 11, 2026"
+    },
+    "09a95400-a3d0-46f4-a498-6447cf8af128": {
+      "title": "Treating GitHub Profile as a Product · Anmoll W.",
+      "content_snippet": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nJoin now\nSign in\nAnmoll W.’s Post\nAnmoll W.\n\nLink Whisper•10K followers\n\n3h\n\nYour GitHub profile has users. \nMost PMs have never thought about who they are. \nI rebuilt mine end-to-end this weekend. \n\nA GitHub profile has users recruiters, collaborators, potential co-founders. \nIt has information architecture and a job to do. \n\nIf you would not ship a product with broken navigation and no onboarding, why would you accept that from your professional presence? Here is what I changed: Stripped the profile README to what matters.",
+      "full_content_text": "Skip to main content\nLinkedIn\nTop Content\nPeople\nLearning\nJobs\nGames\nJoin now\nSign in\nAnmoll W.’s Post\nAnmoll W.\n\nLink Whisper•10K followers\n\n3h\n\nYour GitHub profile has users. \nMost PMs have never thought about who they are. \nI rebuilt mine end-to-end this weekend. \n\nA GitHub profile has users recruiters, collaborators, potential co-founders. \nIt has information architecture and a job to do. \n\nIf you would not ship a product with broken navigation and no onboarding, why would you accept that from your professional presence? Here is what I changed: Stripped the profile README to what matters. One lead paragraph. \n\nThree active projects with linked build stories. A clean stack section. Four writing series linking to 22 posts all from real working sessions. \n\nThree of those repos are private. That was the most clarifying decision. Private code is not invisible work. The decisions made, the problems solved, the blog post that documents the thinking that matters more than the source. \n\nEvery private repo has a description and a paired post so visitors still get the full picture. The whole setup was built without touching GitHub's UI beyond pushing commits. \n\nJust structured markdown and clear information architecture. Your GitHub is a product. Most PMs have never audited it like one. \n\nWhat is the first thing you would change on yours if you ran a product review on it today? \n\n#ProductManagement #BuildInPublic #AI #Tech\n\n37\n14 Comments\nLike\nComment\nShare\nAnmoll W.\n\nLink Whisper•10K followers\n\n3h\n\nhttps://github.com/Anmoll-W\n\nLike\nReply\n1 Reaction\nAnmoll W.\n\nLink Whisper•10K followers\n\n3h\n\nhttps://github.com/Anmoll-W/blog\n\nLike\nReply\n1 Reaction\nApekshit Moudgil\n\nPaytm•9K followers\n\n2h\n\nThis is great Anmoll. Just curious - Hope you have evals and the results in projects? \n\nLike\nReply\n1 Reaction\nSri Vidhya Bharathi\n\nOther•2K followers\n\n1h\n\nIn an AI-first world, everyone is building, but not everyone is visible.\n\nHaving a GitHub that actually reflects your thinking is becoming less optional and more of a baseline. \n\nLike\nReply\n1 Reaction\nKriti Kandhari Kapoor\n\nCornerstone OnDemand•3K followers\n\n2h\n\nWhen are you taking a session on this Anmoll 😝\n\nLike\nReply\n1 Reaction\nRakshita Gupta\n\nMastry (formerly Design…•10K followers\n\n1h\n\nThis is great!\n\nLike\nReply\n1 Reaction\nSachin Sharma\n\nProduct Career Academy•95K followers\n\n3h\n\nThis is a strong reminder that visibility is not everything. How you structure your work matters as much as the work itself.\n\nLike\nReply\n1 Reaction\nHimanshu Kesarwani\n\nRethink Systems•6K followers\n\n1h\n\nThis is awesome Anmoll!\n\nLike\nReply\nSee more comments\n\nTo view or add a comment, sign in\n\n10,105 followers\n\n149 Posts\n 1 Article\nView Profile  Connect\nMore from this author\nStrategic Thinking in Product Management for Startups: Developing Effective Product Strategies with Limited Resources.\nAnmoll W.  3y\nExplore content categories\nCareer\nProductivity\nFinance\nSoft Skills & Emotional Intelligence\nProject Management\nEducation\nShow more \nLinkedIn\n© 2026\nAbout\nAccessibility\nUser Agreement\nPrivacy Policy\nYour California Privacy Choices\nCookie Policy\nCopyright Policy\nBrand Policy\nGuest Controls\nCommunity Guidelines\nLanguage\nSign in to view more content\n\nCreate your free account or sign in to continue your search\n\nSign in with Email\n\nor\n\nNew to LinkedIn? Join now\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.\n\nYour GitHub profile has users. \nMost PMs have never thought about who they are. \nI rebuilt mine end-to-end this weekend. \n\nA GitHub profile has users recruiters, collaborators, potential co-founders. \nIt has information architecture and a job to do. \n\nIf you would not ship a product with broken navigation and no onboarding, why would you accept that from your professional presence? Here is what I changed: Stripped the profile README to what matters. One lead paragraph. \n\nThree active projects with linked build stories. A clean stack section. Four writing series linking to 22 posts all from real working sessions. \n\nThree of those repos are private. That was the most clarifying decision. Private code is not invisible work. The decisions made, the problems solved, the blog post that documents the thinking that matters more than the source. \n\nEvery private repo has a description and a paired post so visitors still get the full picture. The whole setup was built without touching GitHub"
+    },
+    "e0299fa7-a57e-4267-a607-b46cbada6e8d": {
+      "title": "LLM Wiki v2: New Features and Extension · Nav Toor",
+      "content_snippet": "Karpathy&#39;s LLM Wiki got 5,000 stars in 48 hours. Now someone extended it with the features it was missing. Memory lifecycle. Confidence scoring. Knowledge graphs. Automated hooks. Forgetting curves. It&#39;s called LLM Wiki v2. The original pattern was brilliant. AI builds a wiki… pic.twitter.com/pF7BWldpOK &mdash; Nav Toor (@heynavtoor) April 12, 2026",
+      "full_content_text": "Karpathy&#39;s LLM Wiki got 5,000 stars in 48 hours. Now someone extended it with the features it was missing. Memory lifecycle. Confidence scoring. Knowledge graphs. Automated hooks. Forgetting curves. It&#39;s called LLM Wiki v2. The original pattern was brilliant. AI builds a wiki… pic.twitter.com/pF7BWldpOK &mdash; Nav Toor (@heynavtoor) April 12, 2026"
+    },
+    "307fb48f-0d94-48dd-98d1-cc95ae75900f": {
+      "title": "Brett Goldstein's Tweet · Brett Goldstein",
+      "content_snippet": "https://t.co/85spxn8PXg &mdash; brett goldstein (@thatguybg) April 10, 2026",
+      "full_content_text": "https://t.co/85spxn8PXg &mdash; brett goldstein (@thatguybg) April 10, 2026"
+    },
+    "e910c6ec-850c-4b45-b3aa-be46d19d2bee": {
+      "title": "Ronin Content Shared on Social Media · Ronin",
+      "content_snippet": "https://t.co/rN8qLGlibh &mdash; Ronin (@DeRonin_) April 10, 2026",
+      "full_content_text": "https://t.co/rN8qLGlibh &mdash; Ronin (@DeRonin_) April 10, 2026"
+    },
+    "b2070b8a-12ba-4071-8bba-d3d65c0dab2d": {
+      "title": "Making Money Scraping Reddit for Recommendations · James Shields",
+      "content_snippet": "met a guy making $51,000/month by scraping reddit for the phrase &quot;anyone got recommendations for&quot; and emailing the posters within 2 hours not joking he opens reddit every morning runs a search on 8 subreddits in his niche finds people who just publicly asked for exactly what he… &mdash; James Shields (@scaling_shields) April 9, 2026",
+      "full_content_text": "met a guy making $51,000/month by scraping reddit for the phrase &quot;anyone got recommendations for&quot; and emailing the posters within 2 hours not joking he opens reddit every morning runs a search on 8 subreddits in his niche finds people who just publicly asked for exactly what he… &mdash; James Shields (@scaling_shields) April 9, 2026"
+    },
+    "4e5a1140-067a-4345-b7f1-83ca35da44f1": {
+      "title": "Using Claude AI Code to Land Dream Job · Shubham Saboo",
+      "content_snippet": "This guy literally used Claude Code to land his dream job 🤯\n\n740+ listings evaluated. 100+ tailored CVs. Hired as Head of Applied AI.\n\nThen he made it 100% Open Source.\n\nHere's the problem it… | Shubham Saboo | 13 comments\n\nThis guy literally used Claude Code to land his dream job 🤯\n\n740+ listings evaluated. 100+ tailored CVs. Hired as Head of Applied AI.\n\nThen he made it 100% Open Source.\n\nHere",
+      "full_content_text": "This guy literally used Claude Code to land his dream job 🤯\n\n740+ listings evaluated. 100+ tailored CVs. Hired as Head of Applied AI.\n\nThen he made it 100% Open Source.\n\nHere's the problem it… | Shubham Saboo | 13 comments\n\nThis guy literally used Claude Code to land his dream job 🤯\n\n740+ listings evaluated. 100+ tailored CVs. Hired as Head of Applied AI.\n\nThen he made it 100% Open Source.\n\nHere"
+    },
+    "2fa63510-6c99-4227-9ed8-ecc28197d26f": {
+      "title": "India's wealth managers funding defence where VCs won't",
+      "content_snippet": "If VCs won’t fund defence, India’s wealth and asset managers will\n\n360 One’s defence fund, among the first of its kind in the country, is backing the makers of modern war’s eyes and brains. But too much capital can steer companies away from innovation",
+      "full_content_text": "If VCs won’t fund defence, India’s wealth and asset managers will\n\n360 One’s defence fund, among the first of its kind in the country, is backing the makers of modern war’s eyes and brains. But too much capital can steer companies away from innovation"
+    },
+    "a1ba05ae-2024-435a-bc17-088ba2ee94db": {
+      "title": "Ashwin Gopinath",
+      "content_snippet": "https://t.co/kmxV6P8c4Q &mdash; Ashwin Gopinath (@ashwingop) April 10, 2026",
+      "full_content_text": "https://t.co/kmxV6P8c4Q &mdash; Ashwin Gopinath (@ashwingop) April 10, 2026"
+    },
+    "f30e6ce6-0224-4816-9db1-9506ec2f40d3": {
+      "title": "Weekend Website Build Achieves Rapid Organic Growth · Harshit Anand",
+      "content_snippet": "I vibe coded www.bengaluru.rent over a weekend and it blew up- 30k organic visits in 5 days. Zero ads. Just word of mouth.\n\nHere's the problem: walk into a Bangalore neighbourhood, broker quotes ₹40K… | Harshit Anand | 148 comments\n\nI vibe coded www.bengaluru.rent over a weekend and it blew up- 30k organic visits in 5 days. Zero ads. Just word of mouth.\n\nHere",
+      "full_content_text": "I vibe coded www.bengaluru.rent over a weekend and it blew up- 30k organic visits in 5 days. Zero ads. Just word of mouth.\n\nHere's the problem: walk into a Bangalore neighbourhood, broker quotes ₹40K… | Harshit Anand | 148 comments\n\nI vibe coded www.bengaluru.rent over a weekend and it blew up- 30k organic visits in 5 days. Zero ads. Just word of mouth.\n\nHere"
+    },
+    "fd1cb438-762e-4a8b-9fe7-6f348f70c7f3": {
+      "title": "Miles Deutscher",
+      "content_snippet": "Claude Code + Obsidian is the most powerful AI combo I&#39;ve ever used. I literally built an AI second brain that runs my entire life. Inspired by Andrej Karpathy&#39;s LLM Knowledge Wiki, this tool has been a complete game-changer. Here&#39;s EXACTLY how to build one for yourself: https://t.co/CY7d3GIgcP pic.twitter.com/3Y3NeCyWlE &mdash; Miles Deutscher (@milesdeutscher) April 8, 2026",
+      "full_content_text": "Claude Code + Obsidian is the most powerful AI combo I&#39;ve ever used. I literally built an AI second brain that runs my entire life. Inspired by Andrej Karpathy&#39;s LLM Knowledge Wiki, this tool has been a complete game-changer. Here&#39;s EXACTLY how to build one for yourself: https://t.co/CY7d3GIgcP pic.twitter.com/3Y3NeCyWlE &mdash; Miles Deutscher (@milesdeutscher) April 8, 2026"
+    },
+    "c031bc32-14ea-47c5-a244-a08130fc7c42": {
+      "title": "GREG ISENBERG",
+      "content_snippet": "The best thing ANY engineer/programmer can do right now is learn how to become a top 1% marketer For 20 years, the engineer was the most important person in the room. They had the rarest skill. They could build the thing. Everyone else had to wait for them. Claude Mythos and… &mdash; GREG ISENBERG (@gregisenberg) April 9, 2026",
+      "full_content_text": "The best thing ANY engineer/programmer can do right now is learn how to become a top 1% marketer For 20 years, the engineer was the most important person in the room. They had the rarest skill. They could build the thing. Everyone else had to wait for them. Claude Mythos and… &mdash; GREG ISENBERG (@gregisenberg) April 9, 2026"
+    },
+    "295ab053-04db-46e6-a712-065481361eec": {
+      "title": "Sharing Ideas with LLM Agents · Andrej Karpathy",
+      "content_snippet": "Wow, this tweet went very viral! I wanted share a possibly slightly improved version of the tweet in an &quot;idea file&quot;. The idea of the idea file is that in this era of LLM agents, there is less of a point/need of sharing the specific code/app, you just share the idea, then the… https://t.co/4UAmYYFzCw &mdash; Andrej Karpathy (@karpathy) April 4, 2026",
+      "full_content_text": "Wow, this tweet went very viral! I wanted share a possibly slightly improved version of the tweet in an &quot;idea file&quot;. The idea of the idea file is that in this era of LLM agents, there is less of a point/need of sharing the specific code/app, you just share the idea, then the… https://t.co/4UAmYYFzCw &mdash; Andrej Karpathy (@karpathy) April 4, 2026"
+    },
+    "0682316a-0782-4f85-8a4c-942421fc9165": {
+      "title": "AI agent retrieves and processes personal genome data · Sowmay Jain",
+      "content_snippet": "i got my whole genome sequenced two years ago and forgot about it. last week i told my ai agent ( @laukiantonson ) to dig up my DNA files • it dug up a two-year-old email • found the download link • pulled down 67 gigabytes of raw DNA. • rented a 32-core, 64GB machine for a… https://t.co/x3rgBU1cDm pic.twitter.com/7sT0tnXJPU &mdash; Sowmay Jain (@sowmay_jain) April 8, 2026",
+      "full_content_text": "i got my whole genome sequenced two years ago and forgot about it. last week i told my ai agent ( @laukiantonson ) to dig up my DNA files • it dug up a two-year-old email • found the download link • pulled down 67 gigabytes of raw DNA. • rented a 32-core, 64GB machine for a… https://t.co/x3rgBU1cDm pic.twitter.com/7sT0tnXJPU &mdash; Sowmay Jain (@sowmay_jain) April 8, 2026"
+    },
+    "7ea89a75-fe2c-4c5e-afc2-3f1f771d04af": {
+      "title": "Unsloth Studio: Free No-Code AI Model Fine-tuning · Shubham Saboo",
+      "content_snippet": "Wait...You can Fine-tune and run Gemma 4 and 500+ open-source for FREE 🤯\n\nJust open a Google Colab. Choose a model. Hit start.\n\nNo code required. 100% free and Open Source.\n\nMeet Unsloth Studio. The… | Shubham Saboo | 29 comments\n\nWait...You can Fine-tune and run Gemma 4 and 500+ open-source for FREE 🤯\n\nJust open a Google Colab. Choose a model. Hit start.\n\nNo code required. 100% free and Open Source.\n\nMeet Unsloth Studio. The open-source, no-code UI for training, running, and exporting open models locally.\n\nFine-tuning open models still means writing training scripts, managing VRAM, debugging",
+      "full_content_text": "Wait...You can Fine-tune and run Gemma 4 and 500+ open-source for FREE 🤯\n\nJust open a Google Colab. Choose a model. Hit start.\n\nNo code required. 100% free and Open Source.\n\nMeet Unsloth Studio. The… | Shubham Saboo | 29 comments\n\nWait...You can Fine-tune and run Gemma 4 and 500+ open-source for FREE 🤯\n\nJust open a Google Colab. Choose a model. Hit start.\n\nNo code required. 100% free and Open Source.\n\nMeet Unsloth Studio. The open-source, no-code UI for training, running, and exporting open models locally.\n\nFine-tuning open models still means writing training scripts, managing VRAM, debugging configs, and praying your Colab session doesn"
+    },
+    "e1f325f6-5f2a-47e3-852e-6bd3d9fa6f5d": {
+      "title": "Profiting in Marketing by Mastering Socials · amrit",
+      "content_snippet": "people in marketing are going to make a lot of money over the next few years you can train your brain by reading this one post to bang on socials https://t.co/sQTbctOmBe &mdash; amrit (@amritwt) April 7, 2026",
+      "full_content_text": "people in marketing are going to make a lot of money over the next few years you can train your brain by reading this one post to bang on socials https://t.co/sQTbctOmBe &mdash; amrit (@amritwt) April 7, 2026"
+    },
+    "591d03f5-d285-4b94-9bf6-ac50405d79ed": {
+      "title": "Masterclass: Become Recognizable in Your Niche in 90 Days · Mubbu",
+      "content_snippet": "A masterclass on becoming a RECOGNIZABLE name in your niche in 90 days: pic.twitter.com/FC4GTfkLyl &mdash; Mubbu (@wizofecom) April 6, 2026",
+      "full_content_text": "A masterclass on becoming a RECOGNIZABLE name in your niche in 90 days: pic.twitter.com/FC4GTfkLyl &mdash; Mubbu (@wizofecom) April 6, 2026"
+    },
+    "797a5e48-f04e-445c-8300-3e26b43831fb": {
+      "title": "Ryan Sarver",
+      "content_snippet": "https://t.co/mdGbEHnc0s &mdash; Ryan Sarver (@rsarver) April 6, 2026",
+      "full_content_text": "https://t.co/mdGbEHnc0s &mdash; Ryan Sarver (@rsarver) April 6, 2026"
+    },
+    "c628f046-e964-4e99-917b-8b922ea57024": {
+      "title": "AI Careers: Stanford Lecture Recommendation · Rony",
+      "content_snippet": "Instead of watching an hour of Netflix, watch this 2-hour Stanford lecture on AI careers. It will teach you more about winning in the AI race than all the AI content you’ve scrolled past this year. pic.twitter.com/G6umhhpRwn &mdash; Rony (@Ronycoder) April 6, 2026",
+      "full_content_text": "Instead of watching an hour of Netflix, watch this 2-hour Stanford lecture on AI careers. It will teach you more about winning in the AI race than all the AI content you’ve scrolled past this year. pic.twitter.com/G6umhhpRwn &mdash; Rony (@Ronycoder) April 6, 2026"
+    },
+    "a56bf8a2-c678-4162-bbef-97396855716f": {
+      "title": "Startup Strategy: Focus on Short-Term Profit, Not Vision · Arnav Kumar",
+      "content_snippet": "If I was starting a company today, I would rather be myopic than visionary.\nStart with a 12 month goal to get rich.\n\nThe landscape is changing so fast that no one can predict 3 months ahead.\n\nA much… | Arnav Kumar\n\nIf I was starting a company today, I would rather be myopic than visionary.\nStart with a 12 month goal to get rich.\n\nThe landscape is changing so fast that no one can predict 3 months ahead.\n\nA much better strategy today is to figure out how to make quick bucks doing unscalable things - \n\n- building wrappers\n- collecting and selling data sets\n- doing projects and implementations.",
+      "full_content_text": "If I was starting a company today, I would rather be myopic than visionary.\nStart with a 12 month goal to get rich.\n\nThe landscape is changing so fast that no one can predict 3 months ahead.\n\nA much… | Arnav Kumar\n\nIf I was starting a company today, I would rather be myopic than visionary.\nStart with a 12 month goal to get rich.\n\nThe landscape is changing so fast that no one can predict 3 months ahead.\n\nA much better strategy today is to figure out how to make quick bucks doing unscalable things - \n\n- building wrappers\n- collecting and selling data sets\n- doing projects and implementations. \n\nIt is a great time to build, tinker and make money.\nDon"
+    },
+    "3d96c20a-bd6e-4995-bf35-ac9ab4529252": {
+      "title": "Video Calls with OpenClaw AI Agents · Shubham Saboo",
+      "content_snippet": "Wait...I can now get on a video call with my OpenClaw AI agents 🤯\n\nFace to face. Voice to voice. On Google Meet.\n\nSend any agent a meeting invite. They join with a face, a cloned voice, and full memory of everything you",
+      "full_content_text": "Wait...I can now get on a video call with my OpenClaw AI agents 🤯\n\nFace to face. Voice to voice. On Google Meet.\n\nSend any agent a meeting invite. They join with a face, a cloned voice, and full memory of everything you"
+    },
+    "cbf4cddd-c04b-4372-a00d-f9802d434220": {
+      "title": "My Biggest Takeaways from Anthropic · Lenny Rachitsky",
+      "content_snippet": "My biggest takeaways from Anthropic",
+      "full_content_text": "My biggest takeaways from Anthropic"
+    },
+    "8db90f4f-3634-45e6-9437-e44e0c3b18fc": {
+      "title": "Obsidian's Unique Remote Work Culture & Principles · kepano",
+      "content_snippet": "Obsidian is weird: - 7 full-time employees - ~1 million users per employee - fully remote - 1 in-person meetup per year - no scheduled meetings - no stand-ups - deep focus is prioritized - our manifesto guides our product What works for us may not work for you. &mdash; kepano (@kepano) August 8, 2025",
+      "full_content_text": "Obsidian is weird: - 7 full-time employees - ~1 million users per employee - fully remote - 1 in-person meetup per year - no scheduled meetings - no stand-ups - deep focus is prioritized - our manifesto guides our product What works for us may not work for you. &mdash; kepano (@kepano) August 8, 2025"
+    },
+    "9ecf1737-0d2e-4182-9916-6ee71cb9578e": {
+      "title": "AI Job Search System Now Open-Source · Hesam",
+      "content_snippet": "bro created an AI job search system for Claude Code that scored 700+ job applications and actually got him a job. AND IT&#39;S NOW OPEN-SOURCE. It scans multiple company career pages, rewrites your CV per job, and even fills application forms. The repo has: &gt; 14 skill modes… pic.twitter.com/VOM4M5jzU6 &mdash; ℏεsam (@Hesamation) April 5, 2026",
+      "full_content_text": "bro created an AI job search system for Claude Code that scored 700+ job applications and actually got him a job. AND IT&#39;S NOW OPEN-SOURCE. It scans multiple company career pages, rewrites your CV per job, and even fills application forms. The repo has: &gt; 14 skill modes… pic.twitter.com/VOM4M5jzU6 &mdash; ℏεsam (@Hesamation) April 5, 2026"
+    },
+    "9645acbb-28b1-4f33-b058-3bf1c72033c9": {
+      "title": "How to Make AI Advisors Argue for Better Answers · Shann Holmberg",
+      "content_snippet": "how to stop claude from being a YES-MAN Ole built a skill that forces 5 AI advisors to argue about your question, blind-review each other, and hand you a verdict you can trust Here&#39;s how it works and how to set it up 🧵 https://t.co/3anaY5Hgih pic.twitter.com/ZKZqrRWt7i &mdash; Shann³ (@shannholmberg) March 31, 2026",
+      "full_content_text": "how to stop claude from being a YES-MAN Ole built a skill that forces 5 AI advisors to argue about your question, blind-review each other, and hand you a verdict you can trust Here&#39;s how it works and how to set it up 🧵 https://t.co/3anaY5Hgih pic.twitter.com/ZKZqrRWt7i &mdash; Shann³ (@shannholmberg) March 31, 2026"
+    },
+    "82dd79f2-dced-4f6e-9efe-fd2c18cd3e10": {
+      "title": "Karpathy's Second Brain System Breakdown and Build · Corey Ganim",
+      "content_snippet": "Best breakdown of Karpathy&#39;s &quot;second brain&quot; system I&#39;ve seen. My co-founder turned it into an actual step-by-step build. The 80/20: 1. Three folders: raw/ (dump everything), wiki/ (AI organizes it), outputs/ (AI answers your questions) 2. One schema file (CLAUDE.md) that tells… https://t.co/fC6PXwucAP &mdash; Corey Ganim (@coreyganim) April 5, 2026",
+      "full_content_text": "Best breakdown of Karpathy&#39;s &quot;second brain&quot; system I&#39;ve seen. My co-founder turned it into an actual step-by-step build. The 80/20: 1. Three folders: raw/ (dump everything), wiki/ (AI organizes it), outputs/ (AI answers your questions) 2. One schema file (CLAUDE.md) that tells… https://t.co/fC6PXwucAP &mdash; Corey Ganim (@coreyganim) April 5, 2026"
+    },
+    "a4623198-9795-4e2d-8aea-abb50ef89f7b": {
+      "title": "Agentic AI's FIX Protocol Comparison",
+      "content_snippet": "Is Agentic AI Approaching Its FIX Protocol Moment? Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n\nYou retrained your model last week. How do you know it",
+      "full_content_text": "Is Agentic AI Approaching Its FIX Protocol Moment? Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n\nYou retrained your model last week. How do you know it"
+    },
+    "83c7ead3-f94a-4574-96ea-aff856602757": {
+      "title": "Carl Vellotti's AI-powered Colleague Dossiers · Aakash Gupta",
+      "content_snippet": "Carl Vellotti has a folder in his Claude Code workspace called &quot;people.&quot; Each file is a dossier on someone he works with. What they care about, what they&#39;ve said in meetings, what their priorities are. He connected it to Granola, the meeting transcriber. After every meeting,… https://t.co/tlqjrHp3Td &mdash; Aakash Gupta (@aakashgupta) April 4, 2026",
+      "full_content_text": "Carl Vellotti has a folder in his Claude Code workspace called &quot;people.&quot; Each file is a dossier on someone he works with. What they care about, what they&#39;ve said in meetings, what their priorities are. He connected it to Granola, the meeting transcriber. After every meeting,… https://t.co/tlqjrHp3Td &mdash; Aakash Gupta (@aakashgupta) April 4, 2026"
+    },
+    "9396181a-6053-4f01-a08f-8965e877fc1c": {
+      "title": "Agent Recommendation Tweet · Aakash Gupta",
+      "content_snippet": "Point your agent to this and thank me later. https://t.co/jtUGcKTuUu &mdash; Aakash Gupta (@aakashgupta) April 4, 2026",
+      "full_content_text": "Point your agent to this and thank me later. https://t.co/jtUGcKTuUu &mdash; Aakash Gupta (@aakashgupta) April 4, 2026"
+    },
+    "aee2e53b-9b1c-4f1f-8cd9-d2828dcaa384": {
+      "title": "Andrej Karpathy on Farzapedia's Personal AI Approach · Andrej Karpathy",
+      "content_snippet": "Farzapedia, personal wikipedia of Farza, good example following my Wiki LLM tweet. I really like this approach to personalization in a number of ways, compared to &quot;status quo&quot; of an AI that allegedly gets better the more you use it or something: 1. Explicit. The memory artifact… https://t.co/omsJsy8MXq &mdash; Andrej Karpathy (@karpathy) April 4, 2026",
+      "full_content_text": "Farzapedia, personal wikipedia of Farza, good example following my Wiki LLM tweet. I really like this approach to personalization in a number of ways, compared to &quot;status quo&quot; of an AI that allegedly gets better the more you use it or something: 1. Explicit. The memory artifact… https://t.co/omsJsy8MXq &mdash; Andrej Karpathy (@karpathy) April 4, 2026"
+    },
+    "bda83859-37bd-415f-b9e0-ba7b8353decf": {
+      "title": "LLMs for Personal Knowledge Bases · Andrej Karpathy",
+      "content_snippet": "LLM Knowledge Bases Something I&#39;m finding very useful recently: using LLMs to build personal knowledge bases for various topics of research interest. In this way, a large fraction of my recent token throughput is going less into manipulating code, and more into manipulating… &mdash; Andrej Karpathy (@karpathy) April 2, 2026",
+      "full_content_text": "LLM Knowledge Bases Something I&#39;m finding very useful recently: using LLMs to build personal knowledge bases for various topics of research interest. In this way, a large fraction of my recent token throughput is going less into manipulating code, and more into manipulating… &mdash; Andrej Karpathy (@karpathy) April 2, 2026"
+    },
+    "9eed7b08-c177-44a3-aa31-55e9ae2e7025": {
+      "title": "Underinvested Areas Frontier Biology · Brian Armstrong",
+      "content_snippet": "Some of the most underinvested areas in frontier biology that could accelerate civilizational progress: - Cheap, large-scale DNA synthesis (writing entire chromosomes or full organisms) - Real-time, non-destructive RNA sequencing in living cells - Highly accurate AI-powered… &mdash; Brian Armstrong (@brian_armstrong) April 4, 2026",
+      "full_content_text": "Some of the most underinvested areas in frontier biology that could accelerate civilizational progress: - Cheap, large-scale DNA synthesis (writing entire chromosomes or full organisms) - Real-time, non-destructive RNA sequencing in living cells - Highly accurate AI-powered… &mdash; Brian Armstrong (@brian_armstrong) April 4, 2026"
+    },
+    "8e47dd49-fa6d-4ffb-bdfd-3546a6775e74": {
+      "title": "McKinsey GTM Framework for User Growth and Deals · Apurv Kaushal",
+      "content_snippet": "Been 4 years since I left McKinsey. One thing stuck with me: a GTM (Go to market) framework that I have applied multiple times. \n\nUsed it to hit 1M+ peak daily users and close enterprise deals… | Apurv Kaushal",
+      "full_content_text": "Been 4 years since I left McKinsey. One thing stuck with me: a GTM (Go to market) framework that I have applied multiple times. \n\nUsed it to hit 1M+ peak daily users and close enterprise deals… | Apurv Kaushal"
+    },
+    "754246c9-091b-4ffb-8658-e4091a2e087b": {
+      "title": "Boosting Employee LinkedIn Presence for YC Startups · Kunwar Raj",
+      "content_snippet": "I have been convincing a lot of the YC founders we work with to encourage their employees to post more actively on Linkedin. \n\nIt works really well.\n\nWe work with 27 YC companies, and 7 of them have… | Kunwar Raj",
+      "full_content_text": "I have been convincing a lot of the YC founders we work with to encourage their employees to post more actively on Linkedin. \n\nIt works really well.\n\nWe work with 27 YC companies, and 7 of them have… | Kunwar Raj"
+    },
+    "a9d492c6-64ea-4ce6-b405-ef7cdbb20190": {
+      "title": "Medvi: $1.8B Telehealth GLP-1 Startup with 2 Employees · Jon Oringer",
+      "content_snippet": "The NYT just profiled a $1.8B revenue company with 2 employees. Medvi is a telehealth GLP-1 provider built by Matthew Gallagher, 41, from his house in LA. He launched in September 2024 with $20,000. Here are the numbers: Month 1: 300 customers Month 2: 1,300 customers 2025 full… &mdash; Jon Oringer (@jonoringer) April 2, 2026",
+      "full_content_text": "The NYT just profiled a $1.8B revenue company with 2 employees. Medvi is a telehealth GLP-1 provider built by Matthew Gallagher, 41, from his house in LA. He launched in September 2024 with $20,000. Here are the numbers: Month 1: 300 customers Month 2: 1,300 customers 2025 full… &mdash; Jon Oringer (@jonoringer) April 2, 2026"
+    },
+    "ef1f1e18-b5ba-42e9-9a81-6fb031ce63f5": {
+      "title": "DESIGN.md: AI-powered UI Generation by Google Stitch · Stanislav Beliaev",
+      "content_snippet": "Google Stitch recently introduced 𝗗𝗘𝗦𝗜𝗚𝗡.𝗺𝗱.\n\nA plain markdown file your AI agent reads to generate consistent UI:\n\nNo Figma exports. No JSON schemas. Nothing to configure.\n\nJust add it in… | Stanislav Beliaev | 12 comments",
+      "full_content_text": "Google Stitch recently introduced 𝗗𝗘𝗦𝗜𝗚𝗡.𝗺𝗱.\n\nA plain markdown file your AI agent reads to generate consistent UI:\n\nNo Figma exports. No JSON schemas. Nothing to configure.\n\nJust add it in… | Stanislav Beliaev | 12 comments"
+    },
+    "d2c1768a-8ae6-48d9-842a-5dbfd83cb4d0": {
+      "title": "AI, Software Engineering, and Tech Industry Developers · Tushar Bhardwaj",
+      "content_snippet": "#ai #softwareengineering #buildinpublic #techindustry #developers | Tushar Bhardwaj",
+      "full_content_text": "#ai #softwareengineering #buildinpublic #techindustry #developers | Tushar Bhardwaj"
+    },
+    "e67fdfe3-5ee6-4fd6-89a0-c23ccc5e266a": {
+      "title": "10 Years of Work: Learnings and Advice · Aviral Bhatnagar",
+      "content_snippet": "I completed 10 years of work today, and here are the learnings to that young 23-year-old from an older me:\n\n1. Choose to work with great people over anything else\n2. Nothing beats doing your own… | Aviral Bhatnagar | 10 comments",
+      "full_content_text": "I completed 10 years of work today, and here are the learnings to that young 23-year-old from an older me:\n\n1. Choose to work with great people over anything else\n2. Nothing beats doing your own… | Aviral Bhatnagar | 10 comments"
+    },
+    "4be802fb-887a-493d-852e-877167eaef14": {
+      "title": "Open Source Claude Code Setup with 27 Agents · Alvaro Cintas",
+      "content_snippet": "This is the most complete Claude Code setup that exists right now. 27 agents. 64 skills. 33 commands. All open source. The Anthropic hackathon winner open-sourced his entire system, refined over 10 months of building real products. What&#39;s inside: → 27 agents (plan, review, fix… pic.twitter.com/FhcoewKY3c &mdash; Alvaro Cintas (@dr_cintas) March 30, 2026",
+      "full_content_text": "This is the most complete Claude Code setup that exists right now. 27 agents. 64 skills. 33 commands. All open source. The Anthropic hackathon winner open-sourced his entire system, refined over 10 months of building real products. What&#39;s inside: → 27 agents (plan, review, fix… pic.twitter.com/FhcoewKY3c &mdash; Alvaro Cintas (@dr_cintas) March 30, 2026"
+    },
+    "fab877e9-8184-4885-b85b-860557fc5f3f": {
+      "title": "Personal Brand Authority Masterclass · Mubbu",
+      "content_snippet": "A masterclass on how to become an authority with your personal brand in ANY industry within 90 days: pic.twitter.com/LalV4t32om &mdash; Mubbu (@wizofecom) March 31, 2026",
+      "full_content_text": "A masterclass on how to become an authority with your personal brand in ANY industry within 90 days: pic.twitter.com/LalV4t32om &mdash; Mubbu (@wizofecom) March 31, 2026"
+    },
+    "7ee70004-2ac8-42df-815b-630f9518efd8": {
+      "title": "Removing Sales Department for Product-Led Growth Strategy · Adam Robinson",
+      "content_snippet": "Sometimes a salesperson gets in the way of your PLG, and we had it happen twice… So we removed our sales department entirely. The first one was trying to sell an enterprise version of the product… but the problem is that everything you need to build for an enterprise customer… &mdash; Adam Robinson (@RetentionAdam) April 1, 2026",
+      "full_content_text": "Sometimes a salesperson gets in the way of your PLG, and we had it happen twice… So we removed our sales department entirely. The first one was trying to sell an enterprise version of the product… but the problem is that everything you need to build for an enterprise customer… &mdash; Adam Robinson (@RetentionAdam) April 1, 2026"
+    },
+    "e74ddd07-9e2d-4a6a-8bfd-ce4802e9fd05": {
+      "title": "Google TurboQuant: Faster, Smaller LLMs for AI · Eugenia Vanderstarren",
+      "content_snippet": "This is potentially the biggest news of the year in AI research.\n\nGoogle just released TurboQuant. An algorithm that makes LLM’s smaller and faster, without losing quality.\n\nWhat it does:\n\n->… | Eugenia Vanderstarren",
+      "full_content_text": "This is potentially the biggest news of the year in AI research.\n\nGoogle just released TurboQuant. An algorithm that makes LLM’s smaller and faster, without losing quality.\n\nWhat it does:\n\n->… | Eugenia Vanderstarren"
+    },
+    "121505c4-1e67-47b1-9af9-94df0d26e051": {
+      "title": "Claude AI Discussion · Aaina Narang",
+      "content_snippet": "#claude #ai | Aaina Narang",
+      "full_content_text": "#claude #ai | Aaina Narang"
+    },
+    "0323b859-e0b2-4af7-bba5-20f6d9fd10b4": {
+      "title": "7 Distribution Strategies for Startups · Greg Isenberg",
+      "content_snippet": "200,000+ new vibe coding projects get created every day yet almost NONE of them get customers 7 distribution strategies that actually work right now for your startup: 1. build an MCP server. when someone asks claude or chatgpt the question your product answers, your tool shows… pic.twitter.com/qrAN2EVRfI &mdash; GREG ISENBERG (@gregisenberg) March 30, 2026",
+      "full_content_text": "200,000+ new vibe coding projects get created every day yet almost NONE of them get customers 7 distribution strategies that actually work right now for your startup: 1. build an MCP server. when someone asks claude or chatgpt the question your product answers, your tool shows… pic.twitter.com/qrAN2EVRfI &mdash; GREG ISENBERG (@gregisenberg) March 30, 2026"
+    },
+    "0537805f-2675-474a-a7b9-cc58836ff530": {
+      "title": "Achieving $10k MRR in 30 Days with Cold Outreach · Finn Mallery",
+      "content_snippet": "Now that we’re done at YCombinator, we’re revealing how we went from 0 → $10k MRR in our first 30 days, using only ONE channel (step by step). We spent less than $100 and didn’t have any paid ads, SEO, waitlist, or content marketing. Instead, we sent 50-75 highly targeted cold… pic.twitter.com/TTs6n6LDuv &mdash; Finn Mallery (@fin465) March 31, 2026",
+      "full_content_text": "Now that we’re done at YCombinator, we’re revealing how we went from 0 → $10k MRR in our first 30 days, using only ONE channel (step by step). We spent less than $100 and didn’t have any paid ads, SEO, waitlist, or content marketing. Instead, we sent 50-75 highly targeted cold… pic.twitter.com/TTs6n6LDuv &mdash; Finn Mallery (@fin465) March 31, 2026"
+    },
+    "f7ef32f3-0844-41eb-bbc2-03c0a1405f59": {
+      "title": "Just Talked to an AI Product Manager · Atiq Rehmaan",
+      "content_snippet": "",
+      "full_content_text": ""
+    },
+    "046807b5-04e6-4ca3-b882-ecd9a4991c23": {
+      "title": "AI Product Management Post · Siddhartha Arora",
+      "content_snippet": "",
+      "full_content_text": ""
+    },
+    "338df8b5-eb94-488f-ae31-aaa425bf627d": {
+      "title": "Builders Episode 5: Google DeepMind Antigravity Leaders · Kleiner Perkins",
+      "content_snippet": "Builders episode 5 is live, featuring Google DeepMind's Varun Mohan and Kevin Hou.\n\nOur partners Josh Coyne and Leigh Marie Braswell sit down with the two leaders behind Antigravity to talk about… | Kleiner Perkins",
+      "full_content_text": "Builders episode 5 is live, featuring Google DeepMind's Varun Mohan and Kevin Hou.\n\nOur partners Josh Coyne and Leigh Marie Braswell sit down with the two leaders behind Antigravity to talk about… | Kleiner Perkins"
+    },
+    "5bfd19ec-4f83-4970-b2a9-722db4c8db35": {
+      "title": "Guide to Building and Living with Personal AI Agents · Lenny Rachitsky",
+      "content_snippet": "OpenClaw: The complete guide to building, training, and living with your personal AI agent | Lenny Rachitsky | 21 comments",
+      "full_content_text": "OpenClaw: The complete guide to building, training, and living with your personal AI agent | Lenny Rachitsky | 21 comments"
+    },
+    "0f9fdd9b-3ec5-4da6-b9c1-c2c966b84857": {
+      "title": "AI Agents Replacing Services: $1T Market Shift · Greg Isenberg",
+      "content_snippet": "sequoia put out a blog post called &quot;services is the new software&quot; look at this map of over $1T in services being replaced by AI agents pic.twitter.com/aFmDGhysfl &mdash; GREG ISENBERG (@gregisenberg) March 31, 2026",
+      "full_content_text": "sequoia put out a blog post called &quot;services is the new software&quot; look at this map of over $1T in services being replaced by AI agents pic.twitter.com/aFmDGhysfl &mdash; GREG ISENBERG (@gregisenberg) March 31, 2026"
+    },
+    "65701347-92fb-4835-971f-98b35eeb4f16": {
+      "title": "Placeholder Content Analysis",
+      "content_snippet": "",
+      "full_content_text": ""
+    },
+    "f324e4fc-fc08-4cbb-8c48-fdc03111ac13": {
+      "title": "Winning the AI Race: Beyond Smart Models · Andreessen Horowitz",
+      "content_snippet": "\"The winner of the AI race will not be the company with the smartest model.\n\nIt will be the company that is most effective at making the local hero—the teacher, the accountant, the community… | Andreessen Horowitz | 36 comments",
+      "full_content_text": "\"The winner of the AI race will not be the company with the smartest model.\n\nIt will be the company that is most effective at making the local hero—the teacher, the accountant, the community… | Andreessen Horowitz | 36 comments"
+    }
+  },
+  "questions": [
+    {
+      "question": "How many times did a salesperson get in the way of the company's PLG strategy according to Adam Robinson?",
+      "source_id": "7ee70004-2ac8-42df-815b-630f9518efd8",
+      "source_title": "Removing Sales Department for Product-Led Growth Strategy · Adam Robinson"
+    },
+    {
+      "question": "What was the problem with the first salesperson who was trying to sell an enterprise version of the product?",
+      "source_id": "7ee70004-2ac8-42df-815b-630f9518efd8",
+      "source_title": "Removing Sales Department for Product-Led Growth Strategy · Adam Robinson"
+    },
+    {
+      "question": "What is the name of the new flagship Gemini model mentioned in the roadmap?",
+      "source_id": "51d7d491-6035-4172-b968-43038c10ab97",
+      "source_title": "Google's 2026 AI Roadmap and Gemini Models · Shirish"
+    },
+    {
+      "question": "According to the excerpt, how much faster is Gemini 3.5 Flash compared to Gemini 3.1 Pro?",
+      "source_id": "51d7d491-6035-4172-b968-43038c10ab97",
+      "source_title": "Google's 2026 AI Roadmap and Gemini Models · Shirish"
+    },
+    {
+      "question": "What companies did Shaurya Pratap Singh work across according to the post?",
+      "source_id": "cc8efe40-d3ce-4e1e-a978-d2c1a0f0106c",
+      "source_title": "Learning System Design Through Real-World Case Studies · Shaurya Pratap Singh"
+    },
+    {
+      "question": "How many weeks does Shaurya Pratap Singh suggest it takes to get good at System Design?",
+      "source_id": "cc8efe40-d3ce-4e1e-a978-d2c1a0f0106c",
+      "source_title": "Learning System Design Through Real-World Case Studies · Shaurya Pratap Singh"
+    },
+    {
+      "question": "What is the name of the open-source, no-code UI mentioned in the article for training and running open models?",
+      "source_id": "7ea89a75-fe2c-4c5e-afc2-3f1f771d04af",
+      "source_title": "Unsloth Studio: Free No-Code AI Model Fine-tuning · Shubham Saboo"
+    },
+    {
+      "question": "How many open-source models can be fine-tuned and run for free according to the article?",
+      "source_id": "7ea89a75-fe2c-4c5e-afc2-3f1f771d04af",
+      "source_title": "Unsloth Studio: Free No-Code AI Model Fine-tuning · Shubham Saboo"
+    },
+    {
+      "question": "According to Greg Isenberg, what percentage of SaaS software was product versus the specific person who knew how to make it work?",
+      "source_id": "46e71c77-3133-4ebe-a8cc-f6cc329f8c0b",
+      "source_title": "Agents are the new apps in SaaS · Greg Isenberg"
+    },
+    {
+      "question": "What term did Greg Isenberg use to describe the person in a company who knew how to make software behave?",
+      "source_id": "46e71c77-3133-4ebe-a8cc-f6cc329f8c0b",
+      "source_title": "Agents are the new apps in SaaS · Greg Isenberg"
+    },
+    {
+      "question": "What are the 7 product management interview cases mentioned in Mudra Surana's post?",
+      "source_id": "b1c4f2e5-345d-4ba9-9e2a-b8c23219a563",
+      "source_title": "7 Product Management Interview Prep Cases · Mudra Surana"
+    },
+    {
+      "question": "According to Mudra Surana, how many courses do you need to crack PM interviews?",
+      "source_id": "b1c4f2e5-345d-4ba9-9e2a-b8c23219a563",
+      "source_title": "7 Product Management Interview Prep Cases · Mudra Surana"
+    },
+    {
+      "question": "What was the initial amount of money Matthew Gallagher launched Medvi with?",
+      "source_id": "a9d492c6-64ea-4ce6-b405-ef7cdbb20190",
+      "source_title": "Medvi: $1.8B Telehealth GLP-1 Startup with 2 Employees · Jon Oringer"
+    },
+    {
+      "question": "How many customers did Medvi have in its second month of operation?",
+      "source_id": "a9d492c6-64ea-4ce6-b405-ef7cdbb20190",
+      "source_title": "Medvi: $1.8B Telehealth GLP-1 Startup with 2 Employees · Jon Oringer"
+    },
+    {
+      "question": "According to the excerpt, what is the name of the sales advice model that was picked up during YC?",
+      "source_id": "80d8c374-c80b-44b2-b40a-b22503cb0e64",
+      "source_title": "McKinsey Model Sales Advice for Early-Stage Startups · Chris Pisarski"
+    },
+    {
+      "question": "What specific risk does the excerpt identify that prevents a champion from advocating for a product internally?",
+      "source_id": "80d8c374-c80b-44b2-b40a-b22503cb0e64",
+      "source_title": "McKinsey Model Sales Advice for Early-Stage Startups · Chris Pisarski"
+    },
+    {
+      "question": "How many years has it been since the author left McKinsey?",
+      "source_id": "8e47dd49-fa6d-4ffb-bdfd-3546a6775e74",
+      "source_title": "McKinsey GTM Framework for User Growth and Deals · Apurv Kaushal"
+    },
+    {
+      "question": "What peak daily user milestone did the author achieve using this framework?",
+      "source_id": "8e47dd49-fa6d-4ffb-bdfd-3546a6775e74",
+      "source_title": "McKinsey GTM Framework for User Growth and Deals · Apurv Kaushal"
+    },
+    {
+      "question": "How many job applications did the AI job search system score?",
+      "source_id": "9ecf1737-0d2e-4182-9916-6ee71cb9578e",
+      "source_title": "AI Job Search System Now Open-Source · Hesam"
+    },
+    {
+      "question": "What are the main capabilities of the AI job search system mentioned in the excerpt?",
+      "source_id": "9ecf1737-0d2e-4182-9916-6ee71cb9578e",
+      "source_title": "AI Job Search System Now Open-Source · Hesam"
+    },
+    {
+      "question": "What date did Andrej Karpathy post the tweet about sharing ideas with LLM agents?",
+      "source_id": "295ab053-04db-46e6-a712-065481361eec",
+      "source_title": "Sharing Ideas with LLM Agents · Andrej Karpathy"
+    },
+    {
+      "question": "What concept does Andrej Karpathy propose as an alternative to sharing specific code/app in the era of LLM agents?",
+      "source_id": "295ab053-04db-46e6-a712-065481361eec",
+      "source_title": "Sharing Ideas with LLM Agents · Andrej Karpathy"
+    },
+    {
+      "question": "What two tools does Miles Deutscher claim to have combined to create an AI second brain?",
+      "source_id": "fd1cb438-762e-4a8b-9fe7-6f348f70c7f3",
+      "source_title": "Miles Deutscher"
+    },
+    {
+      "question": "What is the date of the tweet in which Miles Deutscher describes his AI combo experience?",
+      "source_id": "fd1cb438-762e-4a8b-9fe7-6f348f70c7f3",
+      "source_title": "Miles Deutscher"
+    },
+    {
+      "question": "What platform do the OpenClaw AI agents join video calls on?",
+      "source_id": "3d96c20a-bd6e-4995-bf35-ac9ab4529252",
+      "source_title": "Video Calls with OpenClaw AI Agents · Shubham Saboo"
+    },
+    {
+      "question": "What three capabilities do the AI agents have when they join a meeting?",
+      "source_id": "3d96c20a-bd6e-4995-bf35-ac9ab4529252",
+      "source_title": "Video Calls with OpenClaw AI Agents · Shubham Saboo"
+    },
+    {
+      "question": "What is the title of the Sequoia blog post mentioned in the excerpt?",
+      "source_id": "0f9fdd9b-3ec5-4da6-b9c1-c2c966b84857",
+      "source_title": "AI Agents Replacing Services: $1T Market Shift · Greg Isenberg"
+    },
+    {
+      "question": "What is the estimated market value of services being replaced by AI agents according to the map referenced?",
+      "source_id": "0f9fdd9b-3ec5-4da6-b9c1-c2c966b84857",
+      "source_title": "AI Agents Replacing Services: $1T Market Shift · Greg Isenberg"
+    },
+    {
+      "question": "How many YC companies does the author work with?",
+      "source_id": "754246c9-091b-4ffb-8658-e4091a2e087b",
+      "source_title": "Boosting Employee LinkedIn Presence for YC Startups · Kunwar Raj"
+    },
+    {
+      "question": "What does the author encourage employees of YC founders to do more actively?",
+      "source_id": "754246c9-091b-4ffb-8658-e4091a2e087b",
+      "source_title": "Boosting Employee LinkedIn Presence for YC Startups · Kunwar Raj"
+    },
+    {
+      "question": "Who is the author of the article about building a local RAG system on a Mac?",
+      "source_id": "a28601a4-6e39-403f-a8df-7911fd8621dd",
+      "source_title": "I built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together!… | Anoop Nair"
+    },
+    {
+      "question": "What was the author's assessment of whether building a local RAG system was worth it?",
+      "source_id": "a28601a4-6e39-403f-a8df-7911fd8621dd",
+      "source_title": "I built a local RAG system on my Mac! Was it easy? Not at all. Was it worth it? Oh yes, infinitely! This post is to share that journey and wish to learn more along with my LinkedIn peers, together!… | Anoop Nair"
+    },
+    {
+      "question": "According to the article, how long is the Stanford lecture on AI careers?",
+      "source_id": "c628f046-e964-4e99-917b-8b922ea57024",
+      "source_title": "AI Careers: Stanford Lecture Recommendation · Rony"
+    },
+    {
+      "question": "What social media platform and date did Rony post the recommendation about the Stanford lecture?",
+      "source_id": "c628f046-e964-4e99-917b-8b922ea57024",
+      "source_title": "AI Careers: Stanford Lecture Recommendation · Rony"
+    },
+    {
+      "question": "What does Aditya Agarwal claim about the time perception difference between AI and SaaS in Silicon Valley?",
+      "source_id": "9d175a1f-eab3-42ef-898b-e8ef40666404",
+      "source_title": "The Fast Lane to Mediocrity · Aditya Agarwal"
+    },
+    {
+      "question": "According to the article, what happens to entrepreneurs who stop building after starting a company twenty years ago and taking it public?",
+      "source_id": "9d175a1f-eab3-42ef-898b-e8ef40666404",
+      "source_title": "The Fast Lane to Mediocrity · Aditya Agarwal"
+    },
+    {
+      "question": "According to the author, what is the recommended timeframe for the initial goal when starting a company?",
+      "source_id": "a56bf8a2-c678-4162-bbef-97396855716f",
+      "source_title": "Startup Strategy: Focus on Short-Term Profit, Not Vision · Arnav Kumar"
+    },
+    {
+      "question": "What are three examples of unscalable things the author suggests doing to make quick money?",
+      "source_id": "a56bf8a2-c678-4162-bbef-97396855716f",
+      "source_title": "Startup Strategy: Focus on Short-Term Profit, Not Vision · Arnav Kumar"
+    },
+    {
+      "question": "How many followers does Andreessen Horowitz have according to the post?",
+      "source_id": "c5ba1705-2a8d-43d2-9bde-aa269f4f96a1",
+      "source_title": "Marc Andreessen: Strategic Thinking for Every Job · Andreessen Horowitz"
+    },
+    {
+      "question": "What is the main topic of Marc Andreessen's post mentioned in the excerpt?",
+      "source_id": "c5ba1705-2a8d-43d2-9bde-aa269f4f96a1",
+      "source_title": "Marc Andreessen: Strategic Thinking for Every Job · Andreessen Horowitz"
+    },
+    {
+      "question": "How much money did Finn Mallery's company spend to reach $10k MRR in 30 days?",
+      "source_id": "0537805f-2675-474a-a7b9-cc58836ff530",
+      "source_title": "Achieving $10k MRR in 30 Days with Cold Outreach · Finn Mallery"
+    },
+    {
+      "question": "How many cold outreach messages did Finn Mallery's company send as part of their single channel strategy?",
+      "source_id": "0537805f-2675-474a-a7b9-cc58836ff530",
+      "source_title": "Achieving $10k MRR in 30 Days with Cold Outreach · Finn Mallery"
+    },
+    {
+      "question": "What platform did Othmane Khadri use for the onboarding session that reached capacity?",
+      "source_id": "caf6c8ef-06e6-468e-8834-c6b63e27bccb",
+      "source_title": "I did it.\n\nI open sourced a Clay alternative.\n\nYesterday i live onboarded hundreds of people to what i consider to be the state of the art GTM operating system.\n\nI don&amp;#39;t say that because i built it… | Othmane Khadri | 59 comments"
+    },
+    {
+      "question": "How many followers does Othmane Khadri have on LinkedIn according to the post?",
+      "source_id": "caf6c8ef-06e6-468e-8834-c6b63e27bccb",
+      "source_title": "I did it.\n\nI open sourced a Clay alternative.\n\nYesterday i live onboarded hundreds of people to what i consider to be the state of the art GTM operating system.\n\nI don&amp;#39;t say that because i built it… | Othmane Khadri | 59 comments"
+    },
+    {
+      "question": "According to the post, what timeframe is mentioned for people in marketing to make money?",
+      "source_id": "e1f325f6-5f2a-47e3-852e-6bd3d9fa6f5d",
+      "source_title": "Profiting in Marketing by Mastering Socials · amrit"
+    },
+    {
+      "question": "Who is the author of the post about profiting in marketing by mastering socials?",
+      "source_id": "e1f325f6-5f2a-47e3-852e-6bd3d9fa6f5d",
+      "source_title": "Profiting in Marketing by Mastering Socials · amrit"
+    },
+    {
+      "question": "How many full-time employees does Obsidian have?",
+      "source_id": "8db90f4f-3634-45e6-9437-e44e0c3b18fc",
+      "source_title": "Obsidian's Unique Remote Work Culture & Principles · kepano"
+    },
+    {
+      "question": "How many in-person meetups does Obsidian have per year?",
+      "source_id": "8db90f4f-3634-45e6-9437-e44e0c3b18fc",
+      "source_title": "Obsidian's Unique Remote Work Culture & Principles · kepano"
+    },
+    {
+      "question": "What did the engineer build that led to getting hired by the YC startup?",
+      "source_id": "7a54b287-0e63-40fc-b63b-1f1530562840",
+      "source_title": "Build Tool to Get Hired by YC Startup · Manmohit Grewal"
+    },
+    {
+      "question": "How long ago was the engineer hired by Manmohit Grewal's company?",
+      "source_id": "7a54b287-0e63-40fc-b63b-1f1530562840",
+      "source_title": "Build Tool to Get Hired by YC Startup · Manmohit Grewal"
+    },
+    {
+      "question": "How many AI advisors are forced to argue about the question in Ole's skill?",
+      "source_id": "9645acbb-28b1-4f33-b058-3bf1c72033c9",
+      "source_title": "How to Make AI Advisors Argue for Better Answers · Shann Holmberg"
+    },
+    {
+      "question": "What is the main problem that Ole's skill was built to address?",
+      "source_id": "9645acbb-28b1-4f33-b058-3bf1c72033c9",
+      "source_title": "How to Make AI Advisors Argue for Better Answers · Shann Holmberg"
+    },
+    {
+      "question": "According to Greg Isenberg, for how many years was the engineer the most important person in the room?",
+      "source_id": "c031bc32-14ea-47c5-a244-a08130fc7c42",
+      "source_title": "GREG ISENBERG"
+    },
+    {
+      "question": "What skill did the engineer have that made them the rarest and most important person in the room?",
+      "source_id": "c031bc32-14ea-47c5-a244-a08130fc7c42",
+      "source_title": "GREG ISENBERG"
+    },
+    {
+      "question": "According to Dan Koe, how many hours per day should someone commit to during a period of skill development?",
+      "source_id": "cf7a796c-4794-42a6-b864-1b0d8f827358",
+      "source_title": "Reads with Ravi"
+    },
+    {
+      "question": "What time period does Dan Koe recommend for committing to skill development to get ahead in life?",
+      "source_id": "cf7a796c-4794-42a6-b864-1b0d8f827358",
+      "source_title": "Reads with Ravi"
+    },
+    {
+      "question": "How many job listings were evaluated according to the article excerpt?",
+      "source_id": "4e5a1140-067a-4345-b7f1-83ca35da44f1",
+      "source_title": "Using Claude AI Code to Land Dream Job · Shubham Saboo"
+    },
+    {
+      "question": "What position was the person hired for after using Claude Code?",
+      "source_id": "4e5a1140-067a-4345-b7f1-83ca35da44f1",
+      "source_title": "Using Claude AI Code to Land Dream Job · Shubham Saboo"
+    },
+    {
+      "question": "According to Paul Graham, what is the biggest opportunity for would-be startup founders?",
+      "source_id": "a535471e-ff76-4d32-85c6-18af29841a15",
+      "source_title": "Startup Advice: AI vs. Non-AI Opportunities · Paul Graham"
+    },
+    {
+      "question": "What does Paul Graham claim is probably the most underpriced opportunity?",
+      "source_id": "a535471e-ff76-4d32-85c6-18af29841a15",
+      "source_title": "Startup Advice: AI vs. Non-AI Opportunities · Paul Graham"
+    },
+    {
+      "question": "According to the article, what will determine the winner of the AI race?",
+      "source_id": "f324e4fc-fc08-4cbb-8c48-fdc03111ac13",
+      "source_title": "Winning the AI Race: Beyond Smart Models · Andreessen Horowitz"
+    },
+    {
+      "question": "What three types of professionals are mentioned as examples of 'the local hero' in the excerpt?",
+      "source_id": "f324e4fc-fc08-4cbb-8c48-fdc03111ac13",
+      "source_title": "Winning the AI Race: Beyond Smart Models · Andreessen Horowitz"
+    },
+    {
+      "question": "How many followers does Manthan Gupta have according to the post?",
+      "source_id": "5c6b5a82-698b-4fec-8492-5171e9b717c5",
+      "source_title": "Openclaw Memory System | Manthan Gupta"
+    },
+    {
+      "question": "How many posts has Manthan Gupta made according to the profile information shown?",
+      "source_id": "5c6b5a82-698b-4fec-8492-5171e9b717c5",
+      "source_title": "Openclaw Memory System | Manthan Gupta"
+    },
+    {
+      "question": "What type of companies is 360 One's defence fund backing?",
+      "source_id": "2fa63510-6c99-4227-9ed8-ecc28197d26f",
+      "source_title": "India's wealth managers funding defence where VCs won't"
+    },
+    {
+      "question": "What concern does the article raise about too much capital in defence funding?",
+      "source_id": "2fa63510-6c99-4227-9ed8-ecc28197d26f",
+      "source_title": "India's wealth managers funding defence where VCs won't"
+    },
+    {
+      "question": "How many pending LinkedIn connection requests did Muskaan Sancheti have before building the Chrome extension?",
+      "source_id": "77afb02a-3b5e-40be-9029-0b6b618d4740",
+      "source_title": "Chrome Extension for Automating LinkedIn Connections · Muskaan Sancheti"
+    },
+    {
+      "question": "What are examples of keywords that the Chrome extension uses to filter and accept LinkedIn requests?",
+      "source_id": "77afb02a-3b5e-40be-9029-0b6b618d4740",
+      "source_title": "Chrome Extension for Automating LinkedIn Connections · Muskaan Sancheti"
+    },
+    {
+      "question": "How many stars did Karpathy's LLM Wiki receive in 48 hours?",
+      "source_id": "e0299fa7-a57e-4267-a607-b46cbada6e8d",
+      "source_title": "LLM Wiki v2: New Features and Extension · Nav Toor"
+    },
+    {
+      "question": "What are the five features that LLM Wiki v2 added to the original?",
+      "source_id": "e0299fa7-a57e-4267-a607-b46cbada6e8d",
+      "source_title": "LLM Wiki v2: New Features and Extension · Nav Toor"
+    },
+    {
+      "question": "Which two leaders from Google DeepMind are featured in Builders episode 5?",
+      "source_id": "338df8b5-eb94-488f-ae31-aaa425bf627d",
+      "source_title": "Builders Episode 5: Google DeepMind Antigravity Leaders · Kleiner Perkins"
+    },
+    {
+      "question": "What project do Varun Mohan and Kevin Hou lead that is discussed in this episode?",
+      "source_id": "338df8b5-eb94-488f-ae31-aaa425bf627d",
+      "source_title": "Builders Episode 5: Google DeepMind Antigravity Leaders · Kleiner Perkins"
+    },
+    {
+      "question": "What location is mentioned where the ex-Anthropic engineer told the author about Claude?",
+      "source_id": "f59b5fbf-32cf-4581-b5c0-be2b034d23cf",
+      "source_title": "Lunar"
+    },
+    {
+      "question": "What company did the engineer who spoke to the author previously work for?",
+      "source_id": "f59b5fbf-32cf-4581-b5c0-be2b034d23cf",
+      "source_title": "Lunar"
+    },
+    {
+      "question": "What is the name of the folder Carl Vellotti created in his Claude Code workspace?",
+      "source_id": "83c7ead3-f94a-4574-96ea-aff856602757",
+      "source_title": "Carl Vellotti's AI-powered Colleague Dossiers · Aakash Gupta"
+    },
+    {
+      "question": "What tool did Carl Vellotti connect to his people folder to automatically populate it with information?",
+      "source_id": "83c7ead3-f94a-4574-96ea-aff856602757",
+      "source_title": "Carl Vellotti's AI-powered Colleague Dossiers · Aakash Gupta"
+    },
+    {
+      "question": "What is the name of the AI-powered UI generation tool introduced by Google?",
+      "source_id": "ef1f1e18-b5ba-42e9-9a81-6fb031ce63f5",
+      "source_title": "DESIGN.md: AI-powered UI Generation by Google Stitch · Stanislav Beliaev"
+    },
+    {
+      "question": "According to the excerpt, what are three things that DESIGN.md eliminates the need for?",
+      "source_id": "ef1f1e18-b5ba-42e9-9a81-6fb031ce63f5",
+      "source_title": "DESIGN.md: AI-powered UI Generation by Google Stitch · Stanislav Beliaev"
+    },
+    {
+      "question": "What are the three folders mentioned in Karpathy's second brain system?",
+      "source_id": "82dd79f2-dced-4f6e-9efe-fd2c18cd3e10",
+      "source_title": "Karpathy's Second Brain System Breakdown and Build · Corey Ganim"
+    },
+    {
+      "question": "What is the name of the schema file that tells the AI how to organize information?",
+      "source_id": "82dd79f2-dced-4f6e-9efe-fd2c18cd3e10",
+      "source_title": "Karpathy's Second Brain System Breakdown and Build · Corey Ganim"
+    },
+    {
+      "question": "How many organic visits did www.bengaluru.rent receive in 5 days?",
+      "source_id": "f30e6ce6-0224-4816-9db1-9506ec2f40d3",
+      "source_title": "Weekend Website Build Achieves Rapid Organic Growth · Harshit Anand"
+    },
+    {
+      "question": "What is the website URL that Harshit Anand built over a weekend?",
+      "source_id": "f30e6ce6-0224-4816-9db1-9506ec2f40d3",
+      "source_title": "Weekend Website Build Achieves Rapid Organic Growth · Harshit Anand"
+    },
+    {
+      "question": "How much money was pinned on www.bengaluru.rent in 2 weeks according to the post?",
+      "source_id": "bbec9366-3e5c-41be-85ed-b0bb286bce57",
+      "source_title": "AI Matches Flats/Flatmates: Bengaluru.rent Success · Harshit Anand"
+    },
+    {
+      "question": "What AI system is used as the matching engine for the flat and flatmate matching service?",
+      "source_id": "bbec9366-3e5c-41be-85ed-b0bb286bce57",
+      "source_title": "AI Matches Flats/Flatmates: Bengaluru.rent Success · Harshit Anand"
+    },
+    {
+      "question": "How long did Vasilios Syrakis work at Atlassian?",
+      "source_id": "313617e4-532f-4a2e-9536-26f031d6e84c",
+      "source_title": "Laid-off Engineer's Viral Video Job Search Strategy · Harshit Badiger"
+    },
+    {
+      "question": "What was Vasilios Syrakis's area of focus during his time at Atlassian?",
+      "source_id": "313617e4-532f-4a2e-9536-26f031d6e84c",
+      "source_title": "Laid-off Engineer's Viral Video Job Search Strategy · Harshit Badiger"
+    },
+    {
+      "question": "How much money per month was the person making according to the post?",
+      "source_id": "b2070b8a-12ba-4071-8bba-d3d65c0dab2d",
+      "source_title": "Making Money Scraping Reddit for Recommendations · James Shields"
+    },
+    {
+      "question": "How many subreddits in his niche did he search across each morning?",
+      "source_id": "b2070b8a-12ba-4071-8bba-d3d65c0dab2d",
+      "source_title": "Making Money Scraping Reddit for Recommendations · James Shields"
+    },
+    {
+      "question": "According to the article, how many new vibe coding projects are created every day?",
+      "source_id": "0323b859-e0b2-4af7-bba5-20f6d9fd10b4",
+      "source_title": "7 Distribution Strategies for Startups · Greg Isenberg"
+    },
+    {
+      "question": "What is the first distribution strategy mentioned for startups in this article?",
+      "source_id": "0323b859-e0b2-4af7-bba5-20f6d9fd10b4",
+      "source_title": "7 Distribution Strategies for Startups · Greg Isenberg"
+    },
+    {
+      "question": "How many languages are listed in the language selection menu?",
+      "source_id": "2474e594-401f-4810-8eb4-ba70e91e81bc",
+      "source_title": "Page Not Found Error Message"
+    },
+    {
+      "question": "What is the main message displayed on this error page?",
+      "source_id": "2474e594-401f-4810-8eb4-ba70e91e81bc",
+      "source_title": "Page Not Found Error Message"
+    },
+    {
+      "question": "What is the name of the algorithm that Google released to make LLMs smaller and faster?",
+      "source_id": "e74ddd07-9e2d-4a6a-8bfd-ce4802e9fd05",
+      "source_title": "Google TurboQuant: Faster, Smaller LLMs for AI · Eugenia Vanderstarren"
+    },
+    {
+      "question": "Who is the author credited in the article title about Google TurboQuant?",
+      "source_id": "e74ddd07-9e2d-4a6a-8bfd-ce4802e9fd05",
+      "source_title": "Google TurboQuant: Faster, Smaller LLMs for AI · Eugenia Vanderstarren"
+    },
+    {
+      "question": "Who is the author of the post about private equity knowledge?",
+      "source_id": "02c0ce58-3ee5-4197-8211-83370cec6eb9",
+      "source_title": "The Art & Science of Private Equity · Shreya Nethi"
+    },
+    {
+      "question": "What is the primary purpose that Shreya Nethi states for creating this compilation?",
+      "source_id": "02c0ce58-3ee5-4197-8211-83370cec6eb9",
+      "source_title": "The Art & Science of Private Equity · Shreya Nethi"
+    },
+    {
+      "question": "How many agents, skills, and commands are included in the open-sourced Claude Code setup?",
+      "source_id": "8cb09fc9-b0eb-42db-80fa-247288b6cfb9",
+      "source_title": "Open-Source AI Agent System for Claude Code · Alex Cinovoj"
+    },
+    {
+      "question": "What specific components are included in AgentShield and what is its security test coverage percentage?",
+      "source_id": "8cb09fc9-b0eb-42db-80fa-247288b6cfb9",
+      "source_title": "Open-Source AI Agent System for Claude Code · Alex Cinovoj"
+    },
+    {
+      "question": "How many years of work has Aviral Bhatnagar completed as of the article?",
+      "source_id": "e67fdfe3-5ee6-4fd6-89a0-c23ccc5e266a",
+      "source_title": "10 Years of Work: Learnings and Advice · Aviral Bhatnagar"
+    },
+    {
+      "question": "What is the first piece of advice that Aviral Bhatnagar gives to his younger self?",
+      "source_id": "e67fdfe3-5ee6-4fd6-89a0-c23ccc5e266a",
+      "source_title": "10 Years of Work: Learnings and Advice · Aviral Bhatnagar"
+    },
+    {
+      "question": "According to Nikunj K., what three stages of AI evolution does he describe in terms of workplace roles?",
+      "source_id": "d2748ac6-ca31-4d59-bbd5-8b2c91e5c81f",
+      "source_title": "AI's Evolution: Assistant to Autonomous Workers · Nikunj K."
+    },
+    {
+      "question": "What two pieces of evidence does Nikunj K. cite to support his claim about achieving autonomous workers?",
+      "source_id": "d2748ac6-ca31-4d59-bbd5-8b2c91e5c81f",
+      "source_title": "AI's Evolution: Assistant to Autonomous Workers · Nikunj K."
+    },
+    {
+      "question": "How many pages does GBrain contain according to the post?",
+      "source_id": "8fa335fd-2970-4790-a174-699051580d1c",
+      "source_title": "YC CEO's Open-Source AI Brain: GBrain · Shubham Saboo"
+    },
+    {
+      "question": "How many cron jobs are running autonomously in GBrain?",
+      "source_id": "8fa335fd-2970-4790-a174-699051580d1c",
+      "source_title": "YC CEO's Open-Source AI Brain: GBrain · Shubham Saboo"
+    },
+    {
+      "question": "What protocol is mentioned in the article title in relation to Agentic AI?",
+      "source_id": "a4623198-9795-4e2d-8aea-abb50ef89f7b",
+      "source_title": "Agentic AI's FIX Protocol Comparison"
+    },
+    {
+      "question": "What action did the user take regarding their model according to the excerpt?",
+      "source_id": "a4623198-9795-4e2d-8aea-abb50ef89f7b",
+      "source_title": "Agentic AI's FIX Protocol Comparison"
+    },
+    {
+      "question": "How many agents are included in the Claude Code setup described in the article?",
+      "source_id": "4be802fb-887a-493d-852e-877167eaef14",
+      "source_title": "Open Source Claude Code Setup with 27 Agents · Alvaro Cintas"
+    },
+    {
+      "question": "How long was the system refined before being open-sourced?",
+      "source_id": "4be802fb-887a-493d-852e-877167eaef14",
+      "source_title": "Open Source Claude Code Setup with 27 Agents · Alvaro Cintas"
+    },
+    {
+      "question": "What is Farzapedia described as in Andrej Karpathy's tweet?",
+      "source_id": "aee2e53b-9b1c-4f1f-8cd9-d2828dcaa384",
+      "source_title": "Andrej Karpathy on Farzapedia's Personal AI Approach · Andrej Karpathy"
+    },
+    {
+      "question": "On what date did Andrej Karpathy post about Farzapedia's personal AI approach?",
+      "source_id": "aee2e53b-9b1c-4f1f-8cd9-d2828dcaa384",
+      "source_title": "Andrej Karpathy on Farzapedia's Personal AI Approach · Andrej Karpathy"
+    },
+    {
+      "question": "What is Andrej Karpathy using LLMs to build according to the excerpt?",
+      "source_id": "bda83859-37bd-415f-b9e0-ba7b8353decf",
+      "source_title": "LLMs for Personal Knowledge Bases · Andrej Karpathy"
+    },
+    {
+      "question": "What has changed about where Andrej Karpathy's recent token throughput is going?",
+      "source_id": "bda83859-37bd-415f-b9e0-ba7b8353decf",
+      "source_title": "LLMs for Personal Knowledge Bases · Andrej Karpathy"
+    },
+    {
+      "question": "How many gigabytes of raw DNA did the AI agent pull down?",
+      "source_id": "0682316a-0782-4f85-8a4c-942421fc9165",
+      "source_title": "AI agent retrieves and processes personal genome data · Sowmay Jain"
+    },
+    {
+      "question": "How many cores did the rented machine have?",
+      "source_id": "0682316a-0782-4f85-8a4c-942421fc9165",
+      "source_title": "AI agent retrieves and processes personal genome data · Sowmay Jain"
+    },
+    {
+      "question": "Who is the author of the post about treating GitHub profile as a product?",
+      "source_id": "09a95400-a3d0-46f4-a498-6447cf8af128",
+      "source_title": "Treating GitHub Profile as a Product · Anmoll W."
+    },
+    {
+      "question": "What three types of users does a GitHub profile have according to the excerpt?",
+      "source_id": "09a95400-a3d0-46f4-a498-6447cf8af128",
+      "source_title": "Treating GitHub Profile as a Product · Anmoll W."
+    },
+    {
+      "question": "What is the salary range for the Jane Street role mentioned in the post?",
+      "source_id": "864664e6-11db-41a6-8b02-7eef0db5fa1e",
+      "source_title": "Junior New Grad's AI System for Jane Street Role · SemiAnalysis"
+    },
+    {
+      "question": "What frameworks did the junior new grad use to build their AI system?",
+      "source_id": "864664e6-11db-41a6-8b02-7eef0db5fa1e",
+      "source_title": "Junior New Grad's AI System for Jane Street Role · SemiAnalysis"
+    },
+    {
+      "question": "What are three underinvested areas in frontier biology mentioned by Brian Armstrong?",
+      "source_id": "9eed7b08-c177-44a3-aa31-55e9ae2e7025",
+      "source_title": "Underinvested Areas Frontier Biology · Brian Armstrong"
+    },
+    {
+      "question": "On what date did Brian Armstrong post about underinvested areas in frontier biology?",
+      "source_id": "9eed7b08-c177-44a3-aa31-55e9ae2e7025",
+      "source_title": "Underinvested Areas Frontier Biology · Brian Armstrong"
+    }
+  ]
+}
