@@ -1,16 +1,17 @@
 """
 Component 3: Run harness.
 
-Loads data/testset.json, fires each question at ReCall's /ask endpoint,
-captures the (question, retrieved_chunks, answer) triple from the response,
-runs the faithfulness judge on each triple, and writes results to
-data/results_<timestamp>.json.
+Loads a test-set JSON (default: data/testset.json), fires each question at
+ReCall's /ask endpoint, captures the (question, retrieved_chunks, answer)
+triple from the response, runs the faithfulness judge on each triple, and
+writes results to data/results_<timestamp>.json.
 
 Handles token refresh automatically on 401. A single question failing does
 NOT abort the run — errors are logged and the next question proceeds.
 
 Usage:
     uv run python run.py
+    uv run python run.py --testset data/testset_hard.json
 
 Credentials required (in .env):
     SUPABASE_URL, SUPABASE_ANON_KEY, RECALL_REFRESH_TOKEN  — for /ask auth
@@ -18,6 +19,7 @@ Credentials required (in .env):
     (SUPABASE_SERVICE_KEY is NOT needed for eval runs)
 """
 
+import argparse
 import asyncio
 import json
 import os
@@ -36,8 +38,16 @@ load_dotenv()
 RECALL_BASE_URL = os.getenv(
     "RECALL_BASE_URL", "https://recall-production-9941.up.railway.app"
 )
-TESTSET_PATH = Path("data/testset.json")
 RESULTS_DIR = Path("data")
+
+_parser = argparse.ArgumentParser(description="Run groundcheck evaluation.")
+_parser.add_argument(
+    "--testset",
+    default="data/testset.json",
+    help="Path to test-set JSON (default: data/testset.json)",
+)
+_args = _parser.parse_args()
+TESTSET_PATH = Path(_args.testset)
 
 # Pause between questions to stay inside /ask's 20/minute rate limit
 _ASK_DELAY_S = 3.5
@@ -124,7 +134,7 @@ async def _run_one(item: dict, corpus: dict[str, dict], token: str) -> dict:
 
 async def main() -> None:
     if not TESTSET_PATH.exists():
-        print("ERROR: data/testset.json not found. Run testset.py first.", file=sys.stderr)
+        print(f"ERROR: {TESTSET_PATH} not found. Run the appropriate testset generator first.", file=sys.stderr)
         sys.exit(1)
 
     testset = json.loads(TESTSET_PATH.read_text(encoding="utf-8"))
@@ -135,7 +145,7 @@ async def main() -> None:
         print("ERROR: testset.json contains no questions.", file=sys.stderr)
         sys.exit(1)
 
-    print(f"Loaded {len(questions)} questions from testset.")
+    print(f"Loaded {len(questions)} questions from {TESTSET_PATH}.")
     print(f"Corpus index: {len(corpus)} saves available for truncation detection.\n")
 
     token = await auth.get_access_token()
