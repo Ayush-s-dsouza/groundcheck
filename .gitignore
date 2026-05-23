@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Run output (large, regenerable) — testset.json is intentionally tracked
+data/results_*.json
+data/report_*.md
