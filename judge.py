@@ -158,7 +158,7 @@ async def _call_gemini(prompt: str, max_tokens: int = 256) -> str:
     client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
     response = await asyncio.to_thread(
         client.models.generate_content,
-        model="gemini-2.0-flash-lite",
+        model="gemini-2.5-flash-lite",
         contents=prompt,
     )
     return response.text.strip()
