@@ -35,9 +35,10 @@ from judge import judge
 
 load_dotenv()
 
-RECALL_BASE_URL = os.getenv(
-    "RECALL_BASE_URL", "https://recall-production-9941.up.railway.app"
-)
+RECALL_BASE_URL = os.environ.get("RECALL_BASE_URL", "")
+if not RECALL_BASE_URL:
+    print("ERROR: RECALL_BASE_URL is not set. Add it to .env (see .env.example).", file=sys.stderr)
+    sys.exit(1)
 RESULTS_DIR = Path("data")
 
 _parser = argparse.ArgumentParser(description="Run groundcheck evaluation.")
@@ -206,8 +207,8 @@ async def main() -> None:
 
     scored = len(questions) - failed - skipped
     print(f"\nDone. Scored: {scored}  Skipped: {skipped}  Failed: {failed}")
-    print(f"Results → {out_path}")
-    print(f"Report  → uv run python report.py {out_path}")
+    print(f"Results -> {out_path}")
+    print(f"Report  -> uv run python report.py {out_path}")
 
 
 if __name__ == "__main__":

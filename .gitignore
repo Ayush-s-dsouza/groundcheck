@@ -3,6 +3,10 @@ __pycache__/
 *.pyc
 .venv/
 
-# Run output (large, regenerable) — testset.json is intentionally tracked
+# Generated test-sets contain full article text from your personal corpus.
+# Generate your own with testset.py / testset_hard.py — do not commit these.
+data/testset*.json
+
+# Run output (large, regenerable)
 data/results_*.json
 data/report_*.md
