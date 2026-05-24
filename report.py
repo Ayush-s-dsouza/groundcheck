@@ -30,7 +30,7 @@ def _aggregate(results: list[dict]) -> dict:
             "total": len(results), "scored": 0,
             "insufficient": insufficient, "failed": failed,
             "faithfulness_mean": None, "faithfulness_scores": [],
-            "hallucination_total": 0, "truncation_total": 0,
+            "hallucination_total": 0, "truncation_total": 0, "correct_refusal_total": 0,
             "claims_total": 0, "supported_total": 0, "partial_total": 0,
             "inter_judge_agreement_mean": None,
             "judges_used": [], "worst": [],
@@ -38,11 +38,12 @@ def _aggregate(results: list[dict]) -> dict:
 
     scores = [r["judge_result"]["faithfulness_score"] for r in scored]
     agreements = [r["judge_result"]["inter_judge_agreement"] for r in scored]
-    hallucinations = sum(r["judge_result"]["hallucination_count"] for r in scored)
-    truncations = sum(r["judge_result"]["truncation_count"] for r in scored)
-    claims_total = sum(r["judge_result"]["total_claims"] for r in scored)
+    hallucinations   = sum(r["judge_result"]["hallucination_count"] for r in scored)
+    truncations      = sum(r["judge_result"]["truncation_count"] for r in scored)
+    correct_refusals = sum(r["judge_result"].get("correct_refusal_count", 0) for r in scored)
+    claims_total   = sum(r["judge_result"]["total_claims"] for r in scored)
     supported_total = sum(r["judge_result"]["supported_count"] for r in scored)
-    partial_total = sum(r["judge_result"]["partial_count"] for r in scored)
+    partial_total   = sum(r["judge_result"]["partial_count"] for r in scored)
     judges_used: list[str] = scored[0]["judge_result"].get("judges_used", []) if scored else []
 
     worst = sorted(scored, key=lambda r: r["judge_result"]["faithfulness_score"])[:5]
@@ -56,6 +57,7 @@ def _aggregate(results: list[dict]) -> dict:
         "faithfulness_scores": scores,
         "hallucination_total": hallucinations,
         "truncation_total": truncations,
+        "correct_refusal_total": correct_refusals,
         "claims_total": claims_total,
         "supported_total": supported_total,
         "partial_total": partial_total,
@@ -109,6 +111,7 @@ def _render_md(run_meta: dict, agg: dict) -> str:
         f"| Not supported | {agg['claims_total'] - agg['supported_total'] - agg['partial_total']} |",
         f"| └─ Genuine hallucinations | {agg['hallucination_total']} |",
         f"| └─ Truncation-induced failures | {agg['truncation_total']} |",
+        f"| Correct refusals (excluded from score) | {agg['correct_refusal_total']} |",
         f"| Inter-judge agreement | {am:.1%} |" if am is not None else "| Inter-judge agreement | N/A |",
         "",
     ]
@@ -124,22 +127,27 @@ def _render_md(run_meta: dict, agg: dict) -> str:
         ]
 
     if agg["claims_total"] > 0:
-        not_sup = agg["claims_total"] - agg["supported_total"] - agg["partial_total"]
-        h_pct = agg["hallucination_total"] / agg["claims_total"]
-        t_pct = agg["truncation_total"] / agg["claims_total"]
+        graded_total = agg["claims_total"] - agg["correct_refusal_total"]
+        not_sup = agg["claims_total"] - agg["supported_total"] - agg["partial_total"] - agg["correct_refusal_total"]
+        denom = graded_total if graded_total > 0 else 1
+        h_pct = agg["hallucination_total"] / denom
+        t_pct = agg["truncation_total"] / denom
         lines += [
             "## Failure Breakdown",
             "",
-            f"Of **{agg['claims_total']}** claims checked across all scored answers:",
+            f"Of **{agg['claims_total']}** total claims across all scored answers:",
             "",
-            f"- **{agg['supported_total']} supported** — the retrieved chunks contained the claimed information.",
-            f"- **{agg['partial_total']} partially supported** — chunks hinted at but didn't fully confirm the claim.",
-            f"- **{not_sup} not supported**, of which:",
-            f"  - **{agg['hallucination_total']} ({h_pct:.1%}) are genuine hallucinations** — the claim is not in the full source article either.",
-            f"  - **{agg['truncation_total']} ({t_pct:.1%}) are truncation-induced** — the information exists in the article but was past the 600-char snippet window.",
+            f"- **{agg['correct_refusal_total']} correct refusals** — model declined to answer; info absent from all retrieved sources. _Excluded from faithfulness score._",
+            f"- Of the remaining **{graded_total} graded claims**:",
+            f"  - **{agg['supported_total']} supported** — retrieved chunks contained the claimed information.",
+            f"  - **{agg['partial_total']} partially supported** — chunks hinted at but didn't fully confirm the claim.",
+            f"  - **{not_sup} not supported**, of which:",
+            f"    - **{agg['hallucination_total']} ({h_pct:.1%} of graded) are genuine hallucinations** — claim not in full source article.",
+            f"    - **{agg['truncation_total']} ({t_pct:.1%} of graded) are truncation-induced** — info exists past the 600-char snippet window.",
             "",
-            "> **Truncation failures** → fix by increasing the snippet size in `/ask` or using smaller, denser chunks.",
+            "> **Truncation failures** → fix by increasing the snippet size in `/ask`.",
             "> **Genuine hallucinations** → the LLM invented information not present in any retrieved source.",
+            "> **Correct refusals** → the model correctly declined to answer; no fix needed.",
             "",
         ]
 
@@ -192,6 +200,7 @@ def _render_md(run_meta: dict, agg: dict) -> str:
 # ── CLI ───────────────────────────────────────────────────────────────────────
 
 def main() -> None:
+    sys.stdout.reconfigure(encoding='utf-8')
     if len(sys.argv) < 2:
         print("Usage: uv run python report.py data/results_<timestamp>.json")
         sys.exit(1)
@@ -217,6 +226,7 @@ def main() -> None:
         print(f"  Total claims:            {agg['claims_total']}")
         print(f"  Genuine hallucinations:  {agg['hallucination_total']}")
         print(f"  Truncation failures:     {agg['truncation_total']}")
+        print(f"  Correct refusals:        {agg['correct_refusal_total']}")
         print(f"  Inter-judge agreement:   {am:.1%}")
     print(f"  Judges used:             {', '.join(agg['judges_used'])}")
     print("═════════════════════════════════════════════════════════════════\n")

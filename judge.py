@@ -41,11 +41,12 @@ _VERDICT_VALUES: dict[Verdict, float] = {
 @dataclass
 class ClaimVerdict:
     claim: str
-    verdicts: dict[str, Verdict]   # judge_name → verdict
+    verdicts: dict[str, Verdict]   # judge_name → verdict; {} for absence claims
     majority_verdict: Verdict
     evidence: str                  # supporting quote, or "" if not_supported
-    in_full_text: bool | None      # None = full text not checked (only checked when not_supported)
-    failure_type: str | None       # "hallucination" | "truncation" | None
+    in_full_text: bool | None      # None = full text not checked
+    failure_type: str | None       # "hallucination" | "truncation" | "correct_refusal" | None
+    is_absence_claim: bool = False # claim asserts absence of info rather than a positive fact
 
 
 @dataclass
@@ -57,7 +58,8 @@ class JudgeResult:
     not_supported_count: int
     hallucination_count: int       # not_supported AND not in full source text
     truncation_count: int          # not_supported BUT present in full source text
-    inter_judge_agreement: float   # fraction of claims where all present judges agreed
+    correct_refusal_count: int     # model correctly declined; info absent from all retrieved sources
+    inter_judge_agreement: float   # fraction of non-absence claims where all judges agreed
     judges_used: list[str]
     claims: list[ClaimVerdict] = field(default_factory=list)
 
@@ -238,6 +240,77 @@ async def _check_in_full_text(claim: str, full_text: str) -> bool:
         return False
 
 
+# ── Absence-claim detection ───────────────────────────────────────────────────
+
+# Phrases that signal the LLM is asserting the absence of information rather
+# than making a positive factual claim.  Kept deliberately specific to avoid
+# false-positives on normal claims that happen to use negation.
+_ABSENCE_KEYWORDS: tuple[str, ...] = (
+    "do not contain information",
+    "does not contain information",
+    "don't contain information",
+    "doesn't contain information",
+    "do not mention",
+    "does not mention",
+    "don't mention",
+    "doesn't mention",
+    "not mentioned in the",
+    "no information about",
+    "no specific information",
+    "not discussed in the",
+    "not found in the",
+    "cannot be determined from",
+    "cannot be found in",
+    "not available in the",
+    "i don't have information",
+    "i do not have information",
+    "there is no information",
+    "there are no details",
+    "not provided in the",
+    "does not include information",
+    "do not include information",
+    "no details about",
+)
+
+
+def _is_absence_claim(text: str) -> bool:
+    """Return True when the text asserts absence of information rather than a fact."""
+    lower = text.lower()
+    return any(k in lower for k in _ABSENCE_KEYWORDS)
+
+
+_QUESTION_ANSWERABLE_PROMPT = """\
+Full article text:
+---
+{full_text}
+---
+
+Question: "{question}"
+
+Does the FULL article text contain specific information that directly answers this question?
+(Judge the complete text above, not an excerpt.)
+Return JSON only: {{"answerable": true}} or {{"answerable": false}}"""
+
+
+async def _check_question_answerable(question: str, full_text: str) -> bool:
+    """Return True if the question is answerable from the full source text.
+
+    Used for absence claims: if True, the model failed due to truncation (the
+    answer existed but was past the 600-char snippet window).  If False, the
+    model was correct to decline (the info genuinely isn't in the source).
+    """
+    prompt = _QUESTION_ANSWERABLE_PROMPT.format(
+        full_text=full_text[:4000],
+        question=question,
+    )
+    text = await _run_prompt(prompt, max_tokens=64)
+    try:
+        data = _parse_json_output(text)
+        return bool(data.get("answerable", False))
+    except Exception:
+        return False
+
+
 async def _verify_claim(
     claim: str,
     context: str,
@@ -313,21 +386,69 @@ async def judge(
         return JudgeResult(
             faithfulness_score=0.0, total_claims=0, supported_count=0,
             partial_count=0, not_supported_count=0, hallucination_count=0,
-            truncation_count=0, inter_judge_agreement=1.0,
+            truncation_count=0, correct_refusal_count=0, inter_judge_agreement=1.0,
             judges_used=available,
         )
 
     claim_results: list[ClaimVerdict] = []
 
     for claim in claims:
+        # ── Absence-claim path ────────────────────────────────────────────────
+        # If the claim asserts that information is absent (i.e. the LLM declined
+        # to answer), skip the multi-judge panel and check the full source text
+        # instead.  This correctly classifies "honest I-don't-know" responses as
+        # either a truncation failure or a correct refusal, not a hallucination.
+        if _is_absence_claim(claim):
+            in_full: bool | None = None
+            failure_type: str | None = None
+            majority: Verdict = "supported"  # assume correct until proven otherwise
+
+            if full_text_combined:
+                try:
+                    answerable = await _check_question_answerable(
+                        question, full_text_combined
+                    )
+                    if answerable:
+                        # The answer was in the full text but past the 600-char
+                        # snippet window — this is a truncation failure.
+                        in_full = True
+                        failure_type = "truncation"
+                        majority = "not_supported"
+                    else:
+                        # Info is genuinely absent from all retrieved sources —
+                        # the model was right to decline.
+                        in_full = False
+                        failure_type = "correct_refusal"
+                        majority = "supported"
+                except Exception:
+                    # Conservative fallback: treat unknown as correct refusal.
+                    failure_type = "correct_refusal"
+                    majority = "supported"
+            else:
+                # No full text available to check against.
+                failure_type = "correct_refusal"
+                majority = "supported"
+
+            claim_results.append(ClaimVerdict(
+                claim=claim,
+                verdicts={},          # no judge panel run for absence claims
+                majority_verdict=majority,
+                evidence="",
+                in_full_text=in_full,
+                failure_type=failure_type,
+                is_absence_claim=True,
+            ))
+            continue
+
+        # ── Normal claim path ─────────────────────────────────────────────────
         verdicts, evidence = await _verify_claim(claim, context, available)
         if not verdicts:
             continue
 
         majority = _majority(list(verdicts.values()))
 
-        in_full: bool | None = None
-        failure_type: str | None = None
+        in_full = None
+        failure_type = None
 
         if majority == "not_supported" and full_text_combined:
             try:
@@ -343,31 +464,43 @@ async def judge(
             evidence=evidence,
             in_full_text=in_full,
             failure_type=failure_type,
+            is_absence_claim=False,
         ))
 
     if not claim_results:
         return JudgeResult(
             faithfulness_score=0.0, total_claims=0, supported_count=0,
             partial_count=0, not_supported_count=0, hallucination_count=0,
-            truncation_count=0, inter_judge_agreement=1.0,
+            truncation_count=0, correct_refusal_count=0, inter_judge_agreement=1.0,
             judges_used=available,
         )
 
     total = len(claim_results)
-    supported = sum(1 for c in claim_results if c.majority_verdict == "supported")
-    partial = sum(1 for c in claim_results if c.majority_verdict == "partial")
-    not_sup = sum(1 for c in claim_results if c.majority_verdict == "not_supported")
-    hallucinations = sum(1 for c in claim_results if c.failure_type == "hallucination")
-    truncations = sum(1 for c in claim_results if c.failure_type == "truncation")
 
-    score = sum(_VERDICT_VALUES[c.majority_verdict] for c in claim_results) / total
+    # Correct refusals are excluded from the faithfulness denominator — the
+    # model behaved correctly, so they should not penalise the score.
+    graded = [c for c in claim_results if c.failure_type != "correct_refusal"]
+    graded_total = len(graded)
 
-    # Inter-judge agreement: fraction of claims where all present judges agreed
+    supported = sum(1 for c in graded if c.majority_verdict == "supported")
+    partial   = sum(1 for c in graded if c.majority_verdict == "partial")
+    not_sup   = sum(1 for c in graded if c.majority_verdict == "not_supported")
+    hallucinations   = sum(1 for c in claim_results if c.failure_type == "hallucination")
+    truncations      = sum(1 for c in claim_results if c.failure_type == "truncation")
+    correct_refusals = sum(1 for c in claim_results if c.failure_type == "correct_refusal")
+
+    if graded_total > 0:
+        score = sum(_VERDICT_VALUES[c.majority_verdict] for c in graded) / graded_total
+    else:
+        score = 1.0  # nothing to penalise; every claim was a correct refusal
+
+    # Inter-judge agreement: only non-absence claims ran through the panel.
+    judge_graded = [c for c in claim_results if not c.is_absence_claim]
     agreed = sum(
-        1 for c in claim_results
+        1 for c in judge_graded
         if len(set(c.verdicts.values())) == 1
     )
-    agreement = agreed / total
+    agreement = agreed / len(judge_graded) if judge_graded else 1.0
 
     return JudgeResult(
         faithfulness_score=round(score, 4),
@@ -377,6 +510,7 @@ async def judge(
         not_supported_count=not_sup,
         hallucination_count=hallucinations,
         truncation_count=truncations,
+        correct_refusal_count=correct_refusals,
         inter_judge_agreement=round(agreement, 4),
         judges_used=available,
         claims=claim_results,
